@@ -1,0 +1,9 @@
+{
+ "style": "Colour per person",
+ "raw": true,
+ "prompt": "Turn each person into a thick stick figure in a different bright colour (red, blue, green, orange, purple) on a pure white background, keeping each person's position, size and pose exactly. Remove all objects, animals and scenery so only the stick figures remain. If nobody is in the photo, output plain white with nothing drawn.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-28 (prompts/aa_trial8.json stick_colour)"
+}

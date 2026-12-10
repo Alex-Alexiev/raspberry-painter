@@ -1,0 +1,9 @@
+{
+ "style": "make the people cartoon characters",
+ "raw": false,
+ "prompt": "Repaint this photo as make the people cartoon characters. Keep the same people, faces, expressions, poses, clothing and composition.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-18 13:00:38"
+}

@@ -1,0 +1,9 @@
+{
+ "style": "a 1960s pop-art comic panel, thick black outlines, flat primary colours (red, yellow, blue), halftone dots, bold shadows",
+ "raw": false,
+ "prompt": "Repaint this photo as a 1960s pop-art comic panel, thick black outlines, flat primary colours (red, yellow, blue), halftone dots, bold shadows. Keep the same people, faces, expressions, poses, clothing and composition.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-25 (prompt trial, keep wording)"
+}

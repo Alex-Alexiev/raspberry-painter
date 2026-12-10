@@ -1,0 +1,9 @@
+{
+ "style": "a thermal infrared camera image, a false-colour heat map where warm faces and skin glow white, yellow and orange, clothes red and magenta, and the cool background deep purple and blue",
+ "raw": false,
+ "prompt": "Repaint this photo as a thermal infrared camera image, a false-colour heat map where warm faces and skin glow white, yellow and orange, clothes red and magenta, and the cool background deep purple and blue. Keep the same people, faces, expressions, poses, clothing and composition.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-26 (prompt trial 2, keep wording)"
+}

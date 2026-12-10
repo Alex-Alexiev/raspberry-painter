@@ -1,0 +1,9 @@
+{
+ "style": "a Japanese woodblock print of the scene, bold dark contours, flat indigo, cream and vermilion colours, broad graphic shadows, simplified faces, minimal texture",
+ "raw": false,
+ "prompt": "Repaint this photo as a Japanese woodblock print of the scene, bold dark contours, flat indigo, cream and vermilion colours, broad graphic shadows, simplified faces, minimal texture. Keep the same people, faces, expressions, poses, clothing and composition.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-25 (prompt trial, keep wording)"
+}

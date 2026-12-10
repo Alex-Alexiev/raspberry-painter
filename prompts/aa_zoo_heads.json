@@ -1,0 +1,9 @@
+{
+ "style": "Zootopia: animal heads only",
+ "raw": true,
+ "prompt": "Replace each person's head with the head of a different cartoon animal (fox, rabbit, bear, cat, tiger, giraffe), Zootopia movie style, matching the head's size and angle. Keep their bodies, clothes and the background the same.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-28 (prompts/aa_trial9.json zoo_heads)"
+}

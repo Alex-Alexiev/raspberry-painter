@@ -1,0 +1,9 @@
+{
+ "style": "Neon outlines, visible parts only",
+ "raw": true,
+ "prompt": "Trace every person with glowing neon outlines on a pure black background, exactly following their pose and framing: yellow around the head and hair, cyan around the eyes, nose and mouth, magenta around the arms and hands, green around the body. Only outline what is visible in the photo; for a close-up face outline just the face and hair at the same size and position.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-28 (prompts/aa_trial7.json neon2)"
+}

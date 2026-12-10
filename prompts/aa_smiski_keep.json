@@ -1,0 +1,9 @@
+{
+ "style": "Smiski: figures in the scene",
+ "raw": true,
+ "prompt": "Replace each person with a pale green Smiski toy figure (round head, no face, soft rubbery body) in exactly the same pose, position and size. Keep the rest of the photo the same.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-28 (prompts/aa_trial9.json smiski_keep)"
+}

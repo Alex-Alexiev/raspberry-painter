@@ -1,0 +1,66 @@
+{
+ "coef": {
+  "move": [
+   0.24013051690130507,
+   0.0
+  ],
+  "conv_thin": [
+   0.053328983321174285,
+   9.600445079902459,
+   0.0,
+   0.0
+  ],
+  "conv_s2": [
+   0.06281559783965139,
+   0.0,
+   0.028241500977266222,
+   0.0
+  ],
+  "conv": [
+   0.06213901585738707,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "conv_co_small": [
+   0.09625939361800133,
+   0.0,
+   0.0,
+   0.09910174781523103
+  ],
+  "wino_F2_3": [
+   0.0788958177512401,
+   0.41544186175415226,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "wino_F4_3": [
+   0.08665344453526728,
+   0.3362574443716789,
+   0.34600709752379544,
+   0.008976138765924634,
+   0.0
+  ],
+  "wino_F2_5": [
+   0.09053093517536571,
+   0.4070167552364396,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "model": "tinynas_u/layer_latency.py",
+ "threads": 3,
+ "device": "Raspberry Pi 4 (1.8 GHz, core 3 isolated)",
+ "fitted_on": "per-layer profiles of 11 models x {direct, f23, f43} builds (792 layers), nt_compiler/nt_wino_bench.py, 2026-12-09",
+ "validation": {
+  "leave_one_model_out_mean_abs_err": 0.081,
+  "held_out_150_original_tinynas_direct": {
+   "mean_abs_err": 0.163,
+   "median": 0.111,
+   "near_budget_30_80ms_mean": 0.066,
+   "near_budget_max": 0.107
+  }
+ }
+}

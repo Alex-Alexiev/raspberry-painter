@@ -1,0 +1,9 @@
+{
+ "style": "Black sticks, red heads",
+ "raw": true,
+ "prompt": "Redraw this photo as simple thick black stick figures on a plain pure white background, one stick figure per person with a red circle for the head, matching every person's exact position, size and arm and leg pose. Erase everything that is not a person (furniture, objects, animals, buildings, scenery) to plain white. If there are no people in the photo, the result is a completely blank white image.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-28 (prompts/aa_trial8.json stick_red)"
+}

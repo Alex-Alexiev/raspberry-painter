@@ -1,0 +1,9 @@
+{
+ "style": "Raspberry heads, flat bodies, light grey",
+ "raw": true,
+ "prompt": "Replace each person's head with a cute cartoon raspberry face (a round red raspberry made of small drupelets, a green leafy top, simple black eyes and a smile) exactly where their head is, with the same size and angle. Draw every person's body as a simple flat cartoon figure in the same pose and the same clothing colours, with bold black outlines. Replace the whole background with a plain flat light grey.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-28 (prompts/aa_trial7.json rhead_grey)"
+}

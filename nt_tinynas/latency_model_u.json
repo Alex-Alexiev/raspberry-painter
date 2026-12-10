@@ -1,0 +1,1121 @@
+{
+ "features": [
+  "gmacs",
+  "act_m",
+  "n_conv",
+  "one"
+ ],
+ "coef": [
+  63.74407288162567,
+  0.6213277484657033,
+  0.0,
+  0.0
+ ],
+ "n_points": 154,
+ "holdout": [
+  {
+   "name": "johnson_w32_d3",
+   "measured_ms": 7.664,
+   "predicted_ms": 7.745703367615071,
+   "err_pct": 1.066066905207084
+  },
+  {
+   "name": "klein_s",
+   "measured_ms": 8.029,
+   "predicted_ms": 7.441980638943502,
+   "err_pct": -7.3112387726553525
+  },
+  {
+   "name": "klein_m",
+   "measured_ms": 36.594,
+   "predicted_ms": 32.081111014429965,
+   "err_pct": -12.332319466497339
+  },
+  {
+   "name": "aa_wood_l",
+   "measured_ms": 111.162,
+   "predicted_ms": 91.24881185153056,
+   "err_pct": -17.9136648751097
+  }
+ ],
+ "points": [
+  {
+   "name": "w16_d1_k3_r64",
+   "kind": "chain",
+   "measured_ms": 0.995,
+   "predicted_ms": 1.0781411482298053,
+   "err_pct": 8.355894294452797
+  },
+  {
+   "name": "w16_d1_k3_r96",
+   "kind": "chain",
+   "measured_ms": 1.245,
+   "predicted_ms": 1.4411249558898105,
+   "err_pct": 15.753008505205651
+  },
+  {
+   "name": "w16_d1_k3_r128",
+   "kind": "chain",
+   "measured_ms": 1.83,
+   "predicted_ms": 1.9493022866138179,
+   "err_pct": 6.519250634634853
+  },
+  {
+   "name": "w16_d1_k5_r64",
+   "kind": "chain",
+   "measured_ms": 1.455,
+   "predicted_ms": 1.6128651879571936,
+   "err_pct": 10.84984109671433
+  },
+  {
+   "name": "w16_d1_k5_r96",
+   "kind": "chain",
+   "measured_ms": 1.762,
+   "predicted_ms": 1.9758489956171987,
+   "err_pct": 12.13671938803625
+  },
+  {
+   "name": "w16_d1_k5_r128",
+   "kind": "chain",
+   "measured_ms": 2.341,
+   "predicted_ms": 2.484026326341206,
+   "err_pct": 6.109625217479962
+  },
+  {
+   "name": "w16_d2_k3_r64",
+   "kind": "chain",
+   "measured_ms": 1.235,
+   "predicted_ms": 1.4196427558999096,
+   "err_pct": 14.950830437239638
+  },
+  {
+   "name": "w16_d2_k3_r96",
+   "kind": "chain",
+   "measured_ms": 1.567,
+   "predicted_ms": 1.7826265635599148,
+   "err_pct": 13.760469914480844
+  },
+  {
+   "name": "w16_d2_k3_r128",
+   "kind": "chain",
+   "measured_ms": 2.14,
+   "predicted_ms": 2.290803894283922,
+   "err_pct": 7.046910947846814
+  },
+  {
+   "name": "w16_d2_k5_r64",
+   "kind": "chain",
+   "measured_ms": 2.261,
+   "predicted_ms": 2.489090835354686,
+   "err_pct": 10.08805109927845
+  },
+  {
+   "name": "w16_d2_k5_r96",
+   "kind": "chain",
+   "measured_ms": 2.547,
+   "predicted_ms": 2.852074643014691,
+   "err_pct": 11.97780302374129
+  },
+  {
+   "name": "w16_d2_k5_r128",
+   "kind": "chain",
+   "measured_ms": 3.134,
+   "predicted_ms": 3.360251973738698,
+   "err_pct": 7.219271657265415
+  },
+  {
+   "name": "w16_d3_k3_r64",
+   "kind": "chain",
+   "measured_ms": 1.539,
+   "predicted_ms": 1.7611443635700135,
+   "err_pct": 14.434331615985286
+  },
+  {
+   "name": "w16_d3_k3_r96",
+   "kind": "chain",
+   "measured_ms": 1.812,
+   "predicted_ms": 2.124128171230019,
+   "err_pct": 17.225616513797945
+  },
+  {
+   "name": "w16_d3_k3_r128",
+   "kind": "chain",
+   "measured_ms": 2.393,
+   "predicted_ms": 2.632305501954026,
+   "err_pct": 10.000229918680578
+  },
+  {
+   "name": "w16_d3_k5_r64",
+   "kind": "chain",
+   "measured_ms": 3.068,
+   "predicted_ms": 3.365316482752178,
+   "err_pct": 9.690889268323929
+  },
+  {
+   "name": "w16_d3_k5_r96",
+   "kind": "chain",
+   "measured_ms": 3.289,
+   "predicted_ms": 3.728300290412183,
+   "err_pct": 13.356652186445212
+  },
+  {
+   "name": "w16_d3_k5_r128",
+   "kind": "chain",
+   "measured_ms": 3.994,
+   "predicted_ms": 4.23647762113619,
+   "err_pct": 6.071047099053332
+  },
+  {
+   "name": "w16_d4_k3_r64",
+   "kind": "chain",
+   "measured_ms": 1.788,
+   "predicted_ms": 2.102645971240118,
+   "err_pct": 17.597649398216888
+  },
+  {
+   "name": "w16_d4_k3_r96",
+   "kind": "chain",
+   "measured_ms": 2.103,
+   "predicted_ms": 2.465629778900123,
+   "err_pct": 17.243451207804217
+  },
+  {
+   "name": "w16_d4_k3_r128",
+   "kind": "chain",
+   "measured_ms": 2.7,
+   "predicted_ms": 2.9738071096241305,
+   "err_pct": 10.141004060152975
+  },
+  {
+   "name": "w16_d4_k5_r64",
+   "kind": "chain",
+   "measured_ms": 3.79,
+   "predicted_ms": 4.2415421301496705,
+   "err_pct": 11.914040373342228
+  },
+  {
+   "name": "w16_d4_k5_r96",
+   "kind": "chain",
+   "measured_ms": 4.143,
+   "predicted_ms": 4.604525937809676,
+   "err_pct": 11.139897123091385
+  },
+  {
+   "name": "w16_d4_k5_r128",
+   "kind": "chain",
+   "measured_ms": 4.739,
+   "predicted_ms": 5.112703268533683,
+   "err_pct": 7.885698850679114
+  },
+  {
+   "name": "w16_d5_k3_r64",
+   "kind": "chain",
+   "measured_ms": 2.094,
+   "predicted_ms": 2.4441475789102225,
+   "err_pct": 16.721469861997264
+  },
+  {
+   "name": "w16_d5_k3_r96",
+   "kind": "chain",
+   "measured_ms": 2.395,
+   "predicted_ms": 2.807131386570227,
+   "err_pct": 17.207991088527223
+  },
+  {
+   "name": "w16_d5_k3_r128",
+   "kind": "chain",
+   "measured_ms": 2.975,
+   "predicted_ms": 3.3153087172942346,
+   "err_pct": 11.438948480478471
+  },
+  {
+   "name": "w16_d5_k5_r64",
+   "kind": "chain",
+   "measured_ms": 4.594,
+   "predicted_ms": 5.117767777547162,
+   "err_pct": 11.401127068941271
+  },
+  {
+   "name": "w16_d5_k5_r96",
+   "kind": "chain",
+   "measured_ms": 4.875,
+   "predicted_ms": 5.480751585207168,
+   "err_pct": 12.425673542711134
+  },
+  {
+   "name": "w16_d5_k5_r128",
+   "kind": "chain",
+   "measured_ms": 5.542,
+   "predicted_ms": 5.988928915931175,
+   "err_pct": 8.064397616946502
+  },
+  {
+   "name": "w24_d1_k3_r64",
+   "kind": "chain",
+   "measured_ms": 2.272,
+   "predicted_ms": 2.546376701994422,
+   "err_pct": 12.076439348346055
+  },
+  {
+   "name": "w24_d1_k3_r96",
+   "kind": "chain",
+   "measured_ms": 3.093,
+   "predicted_ms": 3.3504327870620405,
+   "err_pct": 8.323077499581007
+  },
+  {
+   "name": "w24_d1_k3_r128",
+   "kind": "chain",
+   "measured_ms": 4.862,
+   "predicted_ms": 4.476111306156706,
+   "err_pct": -7.936830395789683
+  },
+  {
+   "name": "w24_d1_k5_r64",
+   "kind": "chain",
+   "measured_ms": 3.505,
+   "predicted_ms": 3.7495057913810457,
+   "err_pct": 6.975914162084046
+  },
+  {
+   "name": "w24_d1_k5_r96",
+   "kind": "chain",
+   "measured_ms": 4.267,
+   "predicted_ms": 4.553561876448664,
+   "err_pct": 6.715769309788228
+  },
+  {
+   "name": "w24_d1_k5_r128",
+   "kind": "chain",
+   "measured_ms": 6.047,
+   "predicted_ms": 5.679240395543329,
+   "err_pct": -6.081686860536975
+  },
+  {
+   "name": "w24_d2_k3_r64",
+   "kind": "chain",
+   "measured_ms": 2.894,
+   "predicted_ms": 3.28421581775957,
+   "err_pct": 13.483614988236688
+  },
+  {
+   "name": "w24_d2_k3_r96",
+   "kind": "chain",
+   "measured_ms": 3.714,
+   "predicted_ms": 4.088271902827189,
+   "err_pct": 10.077326408917306
+  },
+  {
+   "name": "w24_d2_k3_r128",
+   "kind": "chain",
+   "measured_ms": 5.52,
+   "predicted_ms": 5.2139504219218535,
+   "err_pct": -5.544376414459168
+  },
+  {
+   "name": "w24_d2_k5_r64",
+   "kind": "chain",
+   "measured_ms": 5.238,
+   "predicted_ms": 5.690473996532817,
+   "err_pct": 8.638296993753658
+  },
+  {
+   "name": "w24_d2_k5_r96",
+   "kind": "chain",
+   "measured_ms": 6.081,
+   "predicted_ms": 6.494530081600435,
+   "err_pct": 6.80036312449325
+  },
+  {
+   "name": "w24_d2_k5_r128",
+   "kind": "chain",
+   "measured_ms": 7.836,
+   "predicted_ms": 7.6202086006951,
+   "err_pct": -2.7538463413080723
+  },
+  {
+   "name": "w24_d3_k3_r64",
+   "kind": "chain",
+   "measured_ms": 3.551,
+   "predicted_ms": 4.022054933524718,
+   "err_pct": 13.265416320042736
+  },
+  {
+   "name": "w24_d3_k3_r96",
+   "kind": "chain",
+   "measured_ms": 4.367,
+   "predicted_ms": 4.826111018592337,
+   "err_pct": 10.51319025858339
+  },
+  {
+   "name": "w24_d3_k3_r128",
+   "kind": "chain",
+   "measured_ms": 6.253,
+   "predicted_ms": 5.951789537687002,
+   "err_pct": -4.817055210506922
+  },
+  {
+   "name": "w24_d3_k5_r64",
+   "kind": "chain",
+   "measured_ms": 7.122,
+   "predicted_ms": 7.631442201684589,
+   "err_pct": 7.153077810791758
+  },
+  {
+   "name": "w24_d3_k5_r96",
+   "kind": "chain",
+   "measured_ms": 7.836,
+   "predicted_ms": 8.435498286752207,
+   "err_pct": 7.6505651703956925
+  },
+  {
+   "name": "w24_d3_k5_r128",
+   "kind": "chain",
+   "measured_ms": 9.531,
+   "predicted_ms": 9.561176805846872,
+   "err_pct": 0.3166174152436364
+  },
+  {
+   "name": "w24_d4_k3_r64",
+   "kind": "chain",
+   "measured_ms": 4.213,
+   "predicted_ms": 4.759894049289866,
+   "err_pct": 12.981107270113116
+  },
+  {
+   "name": "w24_d4_k3_r96",
+   "kind": "chain",
+   "measured_ms": 5.072,
+   "predicted_ms": 5.5639501343574835,
+   "err_pct": 9.699332302000856
+  },
+  {
+   "name": "w24_d4_k3_r128",
+   "kind": "chain",
+   "measured_ms": 6.828,
+   "predicted_ms": 6.689628653452151,
+   "err_pct": -2.0265282154049404
+  },
+  {
+   "name": "w24_d4_k5_r64",
+   "kind": "chain",
+   "measured_ms": 8.876,
+   "predicted_ms": 9.57241040683636,
+   "err_pct": 7.84599376787247
+  },
+  {
+   "name": "w24_d4_k5_r96",
+   "kind": "chain",
+   "measured_ms": 9.658,
+   "predicted_ms": 10.37646649190398,
+   "err_pct": 7.439081506564301
+  },
+  {
+   "name": "w24_d4_k5_r128",
+   "kind": "chain",
+   "measured_ms": 11.432,
+   "predicted_ms": 11.502145010998643,
+   "err_pct": 0.6135847708068765
+  },
+  {
+   "name": "w24_d5_k3_r64",
+   "kind": "chain",
+   "measured_ms": 4.847,
+   "predicted_ms": 5.497733165055015,
+   "err_pct": 13.425483083453987
+  },
+  {
+   "name": "w24_d5_k3_r96",
+   "kind": "chain",
+   "measured_ms": 5.727,
+   "predicted_ms": 6.301789250122633,
+   "err_pct": 10.036480707571727
+  },
+  {
+   "name": "w24_d5_k3_r128",
+   "kind": "chain",
+   "measured_ms": 7.408,
+   "predicted_ms": 7.427467769217299,
+   "err_pct": 0.26279386092465473
+  },
+  {
+   "name": "w24_d5_k5_r64",
+   "kind": "chain",
+   "measured_ms": 10.644,
+   "predicted_ms": 11.513378611988133,
+   "err_pct": 8.16778102206062
+  },
+  {
+   "name": "w24_d5_k5_r96",
+   "kind": "chain",
+   "measured_ms": 11.503,
+   "predicted_ms": 12.31743469705575,
+   "err_pct": 7.080193836875166
+  },
+  {
+   "name": "w24_d5_k5_r128",
+   "kind": "chain",
+   "measured_ms": 13.161,
+   "predicted_ms": 13.443113216150413,
+   "err_pct": 2.143554563866073
+  },
+  {
+   "name": "w32_d1_k3_r64",
+   "kind": "chain",
+   "measured_ms": 3.341,
+   "predicted_ms": 3.4945327712732692,
+   "err_pct": 4.595413686718618
+  },
+  {
+   "name": "w32_d1_k3_r96",
+   "kind": "chain",
+   "measured_ms": 4.124,
+   "predicted_ms": 4.398945712593505,
+   "err_pct": 6.666966842713524
+  },
+  {
+   "name": "w32_d1_k3_r128",
+   "kind": "chain",
+   "measured_ms": 6.186,
+   "predicted_ms": 5.665123830441837,
+   "err_pct": -8.420241990917598
+  },
+  {
+   "name": "w32_d1_k5_r64",
+   "kind": "chain",
+   "measured_ms": 5.499,
+   "predicted_ms": 5.633428930182821,
+   "err_pct": 2.4446068409314643
+  },
+  {
+   "name": "w32_d1_k5_r96",
+   "kind": "chain",
+   "measured_ms": 6.429,
+   "predicted_ms": 6.537841871503058,
+   "err_pct": 1.692982913408899
+  },
+  {
+   "name": "w32_d1_k5_r128",
+   "kind": "chain",
+   "measured_ms": 8.307,
+   "predicted_ms": 7.80401998935139,
+   "err_pct": -6.054893591532562
+  },
+  {
+   "name": "w32_d2_k3_r64",
+   "kind": "chain",
+   "measured_ms": 4.562,
+   "predicted_ms": 4.779100531306789,
+   "err_pct": 4.758889331582399
+  },
+  {
+   "name": "w32_d2_k3_r96",
+   "kind": "chain",
+   "measured_ms": 5.418,
+   "predicted_ms": 5.683513472627026,
+   "err_pct": 4.900580890125984
+  },
+  {
+   "name": "w32_d2_k3_r128",
+   "kind": "chain",
+   "measured_ms": 7.276,
+   "predicted_ms": 6.949691590475357,
+   "err_pct": -4.484722505836211
+  },
+  {
+   "name": "w32_d2_k5_r64",
+   "kind": "chain",
+   "measured_ms": 8.716,
+   "predicted_ms": 9.056892849125894,
+   "err_pct": 3.9111157540832395
+  },
+  {
+   "name": "w32_d2_k5_r96",
+   "kind": "chain",
+   "measured_ms": 9.612,
+   "predicted_ms": 9.961305790446131,
+   "err_pct": 3.634059409551924
+  },
+  {
+   "name": "w32_d2_k5_r128",
+   "kind": "chain",
+   "measured_ms": 11.473,
+   "predicted_ms": 11.227483908294463,
+   "err_pct": -2.139946759396301
+  },
+  {
+   "name": "w32_d3_k3_r64",
+   "kind": "chain",
+   "measured_ms": 5.704,
+   "predicted_ms": 6.063668291340309,
+   "err_pct": 6.305545079598692
+  },
+  {
+   "name": "w32_d3_k3_r96",
+   "kind": "chain",
+   "measured_ms": 6.592,
+   "predicted_ms": 6.968081232660547,
+   "err_pct": 5.705115786719463
+  },
+  {
+   "name": "w32_d3_k3_r128",
+   "kind": "chain",
+   "measured_ms": 8.601,
+   "predicted_ms": 8.234259350508879,
+   "err_pct": -4.263930351018745
+  },
+  {
+   "name": "w32_d3_k5_r64",
+   "kind": "chain",
+   "measured_ms": 11.885,
+   "predicted_ms": 12.480356768068965,
+   "err_pct": 5.009312310214266
+  },
+  {
+   "name": "w32_d3_k5_r96",
+   "kind": "chain",
+   "measured_ms": 12.838,
+   "predicted_ms": 13.384769709389204,
+   "err_pct": 4.258994464785828
+  },
+  {
+   "name": "w32_d3_k5_r128",
+   "kind": "chain",
+   "measured_ms": 14.673,
+   "predicted_ms": 14.650947827237536,
+   "err_pct": -0.15029082506961286
+  },
+  {
+   "name": "w32_d4_k3_r64",
+   "kind": "chain",
+   "measured_ms": 6.864,
+   "predicted_ms": 7.348236051373829,
+   "err_pct": 7.054721028173497
+  },
+  {
+   "name": "w32_d4_k3_r96",
+   "kind": "chain",
+   "measured_ms": 7.701,
+   "predicted_ms": 8.252648992694066,
+   "err_pct": 7.16334232819201
+  },
+  {
+   "name": "w32_d4_k3_r128",
+   "kind": "chain",
+   "measured_ms": 9.573,
+   "predicted_ms": 9.518827110542396,
+   "err_pct": -0.5658925045190003
+  },
+  {
+   "name": "w32_d4_k5_r64",
+   "kind": "chain",
+   "measured_ms": 15.066,
+   "predicted_ms": 15.903820687012038,
+   "err_pct": 5.5610028342761
+  },
+  {
+   "name": "w32_d4_k5_r96",
+   "kind": "chain",
+   "measured_ms": 16.047,
+   "predicted_ms": 16.808233628332278,
+   "err_pct": 4.743775337024226
+  },
+  {
+   "name": "w32_d4_k5_r128",
+   "kind": "chain",
+   "measured_ms": 17.859,
+   "predicted_ms": 18.07441174618061,
+   "err_pct": 1.206180335856468
+  },
+  {
+   "name": "w32_d5_k3_r64",
+   "kind": "chain",
+   "measured_ms": 7.961,
+   "predicted_ms": 8.63280381140735,
+   "err_pct": 8.438686238002123
+  },
+  {
+   "name": "w32_d5_k3_r96",
+   "kind": "chain",
+   "measured_ms": 8.83,
+   "predicted_ms": 9.537216752727584,
+   "err_pct": 8.00924974776426
+  },
+  {
+   "name": "w32_d5_k3_r128",
+   "kind": "chain",
+   "measured_ms": 10.761,
+   "predicted_ms": 10.803394870575916,
+   "err_pct": 0.3939677592781058
+  },
+  {
+   "name": "w32_d5_k5_r64",
+   "kind": "chain",
+   "measured_ms": 18.323,
+   "predicted_ms": 19.32728460595511,
+   "err_pct": 5.481005326393659
+  },
+  {
+   "name": "w32_d5_k5_r96",
+   "kind": "chain",
+   "measured_ms": 19.165,
+   "predicted_ms": 20.231697547275353,
+   "err_pct": 5.565862495566677
+  },
+  {
+   "name": "w32_d5_k5_r128",
+   "kind": "chain",
+   "measured_ms": 21.042,
+   "predicted_ms": 21.497875665123683,
+   "err_pct": 2.1665034936017546
+  },
+  {
+   "name": "w48_d1_k3_r64",
+   "kind": "chain",
+   "measured_ms": 7.511,
+   "predicted_ms": 7.264444619876683,
+   "err_pct": -3.282590602094484
+  },
+  {
+   "name": "w48_d1_k3_r96",
+   "kind": "chain",
+   "measured_ms": 9.437,
+   "predicted_ms": 8.898275615073812,
+   "err_pct": -5.708640298041614
+  },
+  {
+   "name": "w48_d1_k3_r128",
+   "kind": "chain",
+   "measured_ms": 12.377,
+   "predicted_ms": 11.185639008349792,
+   "err_pct": -9.625603875334965
+  },
+  {
+   "name": "w48_d1_k5_r64",
+   "kind": "chain",
+   "measured_ms": 11.915,
+   "predicted_ms": 12.076960977423179,
+   "err_pct": 1.3593032095944557
+  },
+  {
+   "name": "w48_d1_k5_r96",
+   "kind": "chain",
+   "measured_ms": 13.84,
+   "predicted_ms": 13.710791972620305,
+   "err_pct": -0.9335840128590691
+  },
+  {
+   "name": "w48_d1_k5_r128",
+   "kind": "chain",
+   "measured_ms": 16.751,
+   "predicted_ms": 15.998155365896285,
+   "err_pct": -4.494326512469206
+  },
+  {
+   "name": "w48_d2_k3_r64",
+   "kind": "chain",
+   "measured_ms": 10.026,
+   "predicted_ms": 10.09364307696693,
+   "err_pct": 0.6746766104820562
+  },
+  {
+   "name": "w48_d2_k3_r96",
+   "kind": "chain",
+   "measured_ms": 11.985,
+   "predicted_ms": 11.72747407216406,
+   "err_pct": -2.14873531778005
+  },
+  {
+   "name": "w48_d2_k3_r128",
+   "kind": "chain",
+   "measured_ms": 15.074,
+   "predicted_ms": 14.014837465440042,
+   "err_pct": -7.026419892264547
+  },
+  {
+   "name": "w48_d2_k5_r64",
+   "kind": "chain",
+   "measured_ms": 18.959,
+   "predicted_ms": 19.718675792059916,
+   "err_pct": 4.006940197583818
+  },
+  {
+   "name": "w48_d2_k5_r96",
+   "kind": "chain",
+   "measured_ms": 20.903,
+   "predicted_ms": 21.35250678725705,
+   "err_pct": 2.1504415024496493
+  },
+  {
+   "name": "w48_d2_k5_r128",
+   "kind": "chain",
+   "measured_ms": 23.871,
+   "predicted_ms": 23.639870180533027,
+   "err_pct": -0.9682452325707837
+  },
+  {
+   "name": "w48_d3_k3_r64",
+   "kind": "chain",
+   "measured_ms": 12.714,
+   "predicted_ms": 12.922841534057179,
+   "err_pct": 1.6426107759727744
+  },
+  {
+   "name": "w48_d3_k3_r96",
+   "kind": "chain",
+   "measured_ms": 14.512,
+   "predicted_ms": 14.556672529254307,
+   "err_pct": 0.3078316514216264
+  },
+  {
+   "name": "w48_d3_k3_r128",
+   "kind": "chain",
+   "measured_ms": 17.577,
+   "predicted_ms": 16.84403592253029,
+   "err_pct": -4.170018077429102
+  },
+  {
+   "name": "w48_d3_k5_r64",
+   "kind": "chain",
+   "measured_ms": 25.953,
+   "predicted_ms": 27.360390606696658,
+   "err_pct": 5.422843627698757
+  },
+  {
+   "name": "w48_d3_k5_r96",
+   "kind": "chain",
+   "measured_ms": 27.915,
+   "predicted_ms": 28.994221601893788,
+   "err_pct": 3.86609923658889
+  },
+  {
+   "name": "w48_d3_k5_r128",
+   "kind": "chain",
+   "measured_ms": 30.824,
+   "predicted_ms": 31.281584995169766,
+   "err_pct": 1.4845088086223857
+  },
+  {
+   "name": "w48_d4_k3_r64",
+   "kind": "chain",
+   "measured_ms": 15.233,
+   "predicted_ms": 15.752039991147425,
+   "err_pct": 3.407339270973707
+  },
+  {
+   "name": "w48_d4_k3_r96",
+   "kind": "chain",
+   "measured_ms": 17.15,
+   "predicted_ms": 17.385870986344557,
+   "err_pct": 1.3753410282481533
+  },
+  {
+   "name": "w48_d4_k3_r128",
+   "kind": "chain",
+   "measured_ms": 20.177,
+   "predicted_ms": 19.67323437962053,
+   "err_pct": -2.49673202348946
+  },
+  {
+   "name": "w48_d4_k5_r64",
+   "kind": "chain",
+   "measured_ms": 32.884,
+   "predicted_ms": 35.0021054213334,
+   "err_pct": 6.441142869886256
+  },
+  {
+   "name": "w48_d4_k5_r96",
+   "kind": "chain",
+   "measured_ms": 34.89,
+   "predicted_ms": 36.63593641653053,
+   "err_pct": 5.004116986329969
+  },
+  {
+   "name": "w48_d4_k5_r128",
+   "kind": "chain",
+   "measured_ms": 37.912,
+   "predicted_ms": 38.92329980980651,
+   "err_pct": 2.6674926403421324
+  },
+  {
+   "name": "w48_d5_k3_r64",
+   "kind": "chain",
+   "measured_ms": 17.928,
+   "predicted_ms": 18.581238448237674,
+   "err_pct": 3.6436771990053143
+  },
+  {
+   "name": "w48_d5_k3_r96",
+   "kind": "chain",
+   "measured_ms": 19.755,
+   "predicted_ms": 20.215069443434803,
+   "err_pct": 2.3288759475312797
+  },
+  {
+   "name": "w48_d5_k3_r128",
+   "kind": "chain",
+   "measured_ms": 22.62,
+   "predicted_ms": 22.50243283671078,
+   "err_pct": -0.5197487324899189
+  },
+  {
+   "name": "w48_d5_k5_r64",
+   "kind": "chain",
+   "measured_ms": 39.913,
+   "predicted_ms": 42.64382023597014,
+   "err_pct": 6.8419317915720255
+  },
+  {
+   "name": "w48_d5_k5_r96",
+   "kind": "chain",
+   "measured_ms": 41.797,
+   "predicted_ms": 44.27765123116727,
+   "err_pct": 5.934998280181047
+  },
+  {
+   "name": "w48_d5_k5_r128",
+   "kind": "chain",
+   "measured_ms": 44.908,
+   "predicted_ms": 46.56501462444325,
+   "err_pct": 3.689798308638214
+  },
+  {
+   "name": "w64_d1_k3_r64",
+   "kind": "chain",
+   "measured_ms": 12.961,
+   "predicted_ms": 12.387876694040049,
+   "err_pct": -4.421906534680591
+  },
+  {
+   "name": "w64_d1_k3_r96",
+   "kind": "chain",
+   "measured_ms": 16.153,
+   "predicted_ms": 14.93911466333073,
+   "err_pct": -7.51492191338617
+  },
+  {
+   "name": "w64_d1_k3_r128",
+   "kind": "chain",
+   "measured_ms": 20.342,
+   "predicted_ms": 18.51084782033768,
+   "err_pct": -9.001829611947294
+  },
+  {
+   "name": "w64_d1_k5_r64",
+   "kind": "chain",
+   "measured_ms": 20.92,
+   "predicted_ms": 20.94346132967826,
+   "err_pct": 0.11214784741041631
+  },
+  {
+   "name": "w64_d1_k5_r96",
+   "kind": "chain",
+   "measured_ms": 23.993,
+   "predicted_ms": 23.49469929896894,
+   "err_pct": -2.076858671408575
+  },
+  {
+   "name": "w64_d1_k5_r128",
+   "kind": "chain",
+   "measured_ms": 28.272,
+   "predicted_ms": 27.066432455975892,
+   "err_pct": -4.264174957640443
+  },
+  {
+   "name": "w64_d2_k3_r64",
+   "kind": "chain",
+   "measured_ms": 17.949,
+   "predicted_ms": 17.363270392880338,
+   "err_pct": -3.263299387819174
+  },
+  {
+   "name": "w64_d2_k3_r96",
+   "kind": "chain",
+   "measured_ms": 20.916,
+   "predicted_ms": 19.914508362171016,
+   "err_pct": -4.788160440949436
+  },
+  {
+   "name": "w64_d2_k3_r128",
+   "kind": "chain",
+   "measured_ms": 25.142,
+   "predicted_ms": 23.486241519177966,
+   "err_pct": -6.585627558754409
+  },
+  {
+   "name": "w64_d2_k5_r64",
+   "kind": "chain",
+   "measured_ms": 33.604,
+   "predicted_ms": 34.474439664156755,
+   "err_pct": 2.590285871196154
+  },
+  {
+   "name": "w64_d2_k5_r96",
+   "kind": "chain",
+   "measured_ms": 36.697,
+   "predicted_ms": 37.02567763344744,
+   "err_pct": 0.8956525967992858
+  },
+  {
+   "name": "w64_d2_k5_r128",
+   "kind": "chain",
+   "measured_ms": 40.976,
+   "predicted_ms": 40.59741079045438,
+   "err_pct": -0.9239291525420156
+  },
+  {
+   "name": "w64_d3_k3_r64",
+   "kind": "chain",
+   "measured_ms": 22.661,
+   "predicted_ms": 22.338664091720624,
+   "err_pct": -1.4224257900329984
+  },
+  {
+   "name": "w64_d3_k3_r96",
+   "kind": "chain",
+   "measured_ms": 25.596,
+   "predicted_ms": 24.889902061011302,
+   "err_pct": -2.758626109504212
+  },
+  {
+   "name": "w64_d3_k3_r128",
+   "kind": "chain",
+   "measured_ms": 29.971,
+   "predicted_ms": 28.461635218018255,
+   "err_pct": -5.036084154621951
+  },
+  {
+   "name": "w64_d3_k5_r64",
+   "kind": "chain",
+   "measured_ms": 46.238,
+   "predicted_ms": 48.00541799863525,
+   "err_pct": 3.822436088574879
+  },
+  {
+   "name": "w64_d3_k5_r96",
+   "kind": "chain",
+   "measured_ms": 49.475,
+   "predicted_ms": 50.556655967925934,
+   "err_pct": 2.1862677471974385
+  },
+  {
+   "name": "w64_d3_k5_r128",
+   "kind": "chain",
+   "measured_ms": 53.429,
+   "predicted_ms": 54.12838912493289,
+   "err_pct": 1.3090065786986194
+  },
+  {
+   "name": "w64_d4_k3_r64",
+   "kind": "chain",
+   "measured_ms": 27.361,
+   "predicted_ms": 27.31405779056091,
+   "err_pct": -0.17156613222868844
+  },
+  {
+   "name": "w64_d4_k3_r96",
+   "kind": "chain",
+   "measured_ms": 30.58,
+   "predicted_ms": 29.86529575985159,
+   "err_pct": -2.337162328804471
+  },
+  {
+   "name": "w64_d4_k3_r128",
+   "kind": "chain",
+   "measured_ms": 34.612,
+   "predicted_ms": 33.437028916858544,
+   "err_pct": -3.394692832374487
+  },
+  {
+   "name": "w64_d4_k5_r64",
+   "kind": "chain",
+   "measured_ms": 58.916,
+   "predicted_ms": 61.53639633311375,
+   "err_pct": 4.447682010173388
+  },
+  {
+   "name": "w64_d4_k5_r96",
+   "kind": "chain",
+   "measured_ms": 62.246,
+   "predicted_ms": 64.08763430240444,
+   "err_pct": 2.9586387918973696
+  },
+  {
+   "name": "w64_d4_k5_r128",
+   "kind": "chain",
+   "measured_ms": 66.061,
+   "predicted_ms": 67.65936745941138,
+   "err_pct": 2.4195326431803603
+  },
+  {
+   "name": "w64_d5_k3_r64",
+   "kind": "chain",
+   "measured_ms": 31.927,
+   "predicted_ms": 32.289451489401195,
+   "err_pct": 1.1352506950267647
+  },
+  {
+   "name": "w64_d5_k3_r96",
+   "kind": "chain",
+   "measured_ms": 35.083,
+   "predicted_ms": 34.84068945869188,
+   "err_pct": -0.6906779389109304
+  },
+  {
+   "name": "w64_d5_k3_r128",
+   "kind": "chain",
+   "measured_ms": 39.27,
+   "predicted_ms": 38.41242261569883,
+   "err_pct": -2.1837977700564632
+  },
+  {
+   "name": "w64_d5_k5_r64",
+   "kind": "chain",
+   "measured_ms": 71.498,
+   "predicted_ms": 75.06737466759225,
+   "err_pct": 4.992272046200233
+  },
+  {
+   "name": "w64_d5_k5_r96",
+   "kind": "chain",
+   "measured_ms": 74.842,
+   "predicted_ms": 77.61861263688293,
+   "err_pct": 3.7099658438883654
+  },
+  {
+   "name": "w64_d5_k5_r128",
+   "kind": "chain",
+   "measured_ms": 78.857,
+   "predicted_ms": 81.19034579388989,
+   "err_pct": 2.9589583599298606
+  },
+  {
+   "name": "johnson_w32_d3",
+   "kind": "johnson",
+   "measured_ms": 7.664,
+   "predicted_ms": 7.667840410522473,
+   "err_pct": 0.05010974063769823
+  },
+  {
+   "name": "klein_s",
+   "kind": "unet",
+   "measured_ms": 8.029,
+   "predicted_ms": 7.3568783043449555,
+   "err_pct": -8.371175683834156
+  },
+  {
+   "name": "klein_m",
+   "kind": "unet",
+   "measured_ms": 36.594,
+   "predicted_ms": 32.826861869389866,
+   "err_pct": -10.294414741788641
+  },
+  {
+   "name": "aa_wood_l",
+   "kind": "unet",
+   "measured_ms": 111.162,
+   "predicted_ms": 94.59431479265072,
+   "err_pct": -14.90409061311355
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "style": "an Andy Warhol-style four-colour silkscreen portrait, flat saturated colours, high-contrast face, slight misregistration",
+ "raw": false,
+ "prompt": "Repaint this photo as an Andy Warhol-style four-colour silkscreen portrait, flat saturated colours, high-contrast face, slight misregistration. Keep the same people, faces, expressions, poses, clothing and composition.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-25 (prompt trial, keep wording)"
+}

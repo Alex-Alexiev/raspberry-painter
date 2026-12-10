@@ -1,0 +1,24 @@
+# data, checkpoints and run outputs are never committed (dataset licences: research use only, no redistribution)
+data
+data/
+ckpt/
+out/
+logs/
+results/
+nt_tinynas/cache/
+nt_tinynas/data/
+nt_tinynas/runs/
+nt_tinynas/logs/
+nt_mac_app/ckpt/
+nt_mac_app/.venv/
+nt_mac_app/frames/
+nt_compiler/build*/
+.venv/
+__pycache__/
+*.pyc
+*.pt
+*.npz
+*.npy
+*.tmp
+.DS_Store
+wandb/

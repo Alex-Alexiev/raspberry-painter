@@ -1,0 +1,9 @@
+{
+ "style": "a handcrafted paper-cut scene, people and surroundings built from overlapping coloured paper shapes, bold silhouettes, deep navy shadows, coral and turquoise palette, simple facial features, strong separation between foreground and background",
+ "raw": false,
+ "prompt": "Repaint this photo as a handcrafted paper-cut scene, people and surroundings built from overlapping coloured paper shapes, bold silhouettes, deep navy shadows, coral and turquoise palette, simple facial features, strong separation between foreground and background. Keep the same people, faces, expressions, poses, clothing and composition.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-25 (prompt trial, keep wording)"
+}

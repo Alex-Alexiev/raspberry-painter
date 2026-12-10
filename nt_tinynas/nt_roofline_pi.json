@@ -1,0 +1,3613 @@
+{
+ "threads": 3,
+ "models": [
+  {
+   "name": "nt_tinynas_w32_d3_k5_r64",
+   "macs": 187564032,
+   "flops": 375128064,
+   "bytes": 9397980,
+   "weight_bytes": 662272,
+   "arena_bytes": 1081856,
+   "compiled_ms": 11.838,
+   "ort_ms": 17.747307999798068,
+   "runs": 100,
+   "layers": [
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 104672,
+     "ms": 0.006
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1",
+     "macs": 4915200,
+     "bytes": 322496,
+     "ms": 0.276
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 532576,
+     "ms": 0.016
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 4718592,
+     "bytes": 420032,
+     "ms": 0.28
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.01
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1",
+     "macs": 26214400,
+     "bytes": 399488,
+     "ms": 1.571
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.034
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1 +res",
+     "macs": 26214400,
+     "bytes": 530560,
+     "ms": 1.597
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.018
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1",
+     "macs": 26214400,
+     "bytes": 399488,
+     "ms": 1.571
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.018
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1 +res",
+     "macs": 26214400,
+     "bytes": 530560,
+     "ms": 1.574
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.018
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1",
+     "macs": 26214400,
+     "bytes": 399488,
+     "ms": 1.553
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.017
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1 +res",
+     "macs": 26214400,
+     "bytes": 530560,
+     "ms": 1.58
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 655376,
+     "ms": 0.151
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1081888,
+     "ms": 0.207
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 18874368,
+     "bytes": 838208,
+     "ms": 1.081
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 540960,
+     "ms": 0.025
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 1769472,
+     "bytes": 329676,
+     "ms": 0.24
+    }
+   ]
+  },
+  {
+   "name": "nt_tinynas_w32_d3_k5_r96",
+   "macs": 199606272,
+   "flops": 399212544,
+   "bytes": 11497196,
+   "weight_bytes": 663040,
+   "arena_bytes": 1192000,
+   "compiled_ms": 12.73,
+   "ort_ms": 19.347450999930516,
+   "runs": 100,
+   "layers": [
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 230624,
+     "ms": 0.011
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1",
+     "macs": 11059200,
+     "bytes": 714688,
+     "ms": 0.623
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1192032,
+     "ms": 0.104
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 10616832,
+     "bytes": 915648,
+     "ms": 0.67
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize bilinear (half_pixel)",
+     "macs": 0,
+     "bytes": 426000,
+     "ms": 0.032
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.015
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1",
+     "macs": 26214400,
+     "bytes": 399488,
+     "ms": 1.58
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.037
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1 +res",
+     "macs": 26214400,
+     "bytes": 530560,
+     "ms": 1.595
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.017
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1",
+     "macs": 26214400,
+     "bytes": 399488,
+     "ms": 1.574
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.017
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1 +res",
+     "macs": 26214400,
+     "bytes": 530560,
+     "ms": 1.59
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.018
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1",
+     "macs": 26214400,
+     "bytes": 399488,
+     "ms": 1.571
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.016
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1 +res",
+     "macs": 26214400,
+     "bytes": 530560,
+     "ms": 1.574
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 655376,
+     "ms": 0.148
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1081888,
+     "ms": 0.207
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 18874368,
+     "bytes": 838208,
+     "ms": 1.085
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 540960,
+     "ms": 0.025
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 1769472,
+     "bytes": 329676,
+     "ms": 0.226
+    }
+   ]
+  },
+  {
+   "name": "nt_tinynas_w24_d5_k5_r128",
+   "macs": 197197824,
+   "flops": 394395648,
+   "bytes": 14136572,
+   "weight_bytes": 615168,
+   "arena_bytes": 2113600,
+   "compiled_ms": 13.107,
+   "ort_ms": 20.457748500120942,
+   "runs": 100,
+   "layers": [
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 405728,
+     "ms": 0.058
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1",
+     "macs": 19660800,
+     "bytes": 1262528,
+     "ms": 1.207
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 2113632,
+     "ms": 0.646
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 14155776,
+     "bytes": 1472160,
+     "ms": 1.06
+    },
+    {
+     "op": "AveragePool",
+     "kernel": "avgpool 2x2/2",
+     "macs": 0,
+     "bytes": 491520,
+     "ms": 0.142
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 222752,
+     "ms": 0.041
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1",
+     "macs": 14745600,
+     "bytes": 280416,
+     "ms": 0.884
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 222752,
+     "ms": 0.008
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1 +res",
+     "macs": 14745600,
+     "bytes": 378720,
+     "ms": 0.907
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 222752,
+     "ms": 0.102
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1",
+     "macs": 14745600,
+     "bytes": 280416,
+     "ms": 0.92
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 222752,
+     "ms": 0.04
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1 +res",
+     "macs": 14745600,
+     "bytes": 378720,
+     "ms": 0.936
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 222752,
+     "ms": 0.061
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1",
+     "macs": 14745600,
+     "bytes": 280416,
+     "ms": 0.918
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 222752,
+     "ms": 0.07
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1 +res",
+     "macs": 14745600,
+     "bytes": 378720,
+     "ms": 0.971
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 222752,
+     "ms": 0.076
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1",
+     "macs": 14745600,
+     "bytes": 280416,
+     "ms": 0.957
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 222752,
+     "ms": 0.073
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1 +res",
+     "macs": 14745600,
+     "bytes": 378720,
+     "ms": 0.959
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 222752,
+     "ms": 0.072
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1",
+     "macs": 14745600,
+     "bytes": 280416,
+     "ms": 0.948
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 222752,
+     "ms": 0.07
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 5x5/1 +res",
+     "macs": 14745600,
+     "bytes": 378720,
+     "ms": 0.981
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 491536,
+     "ms": 0.161
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 811424,
+     "ms": 0.188
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 14155776,
+     "bytes": 694208,
+     "ms": 0.885
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 540960,
+     "ms": 0.051
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 1769472,
+     "bytes": 329676,
+     "ms": 0.244
+    }
+   ]
+  },
+  {
+   "name": "nt_scratch_johnson_w32_d3",
+   "macs": 112066560,
+   "flops": 224133120,
+   "bytes": 8933724,
+   "weight_bytes": 316672,
+   "arena_bytes": 1081856,
+   "compiled_ms": 7.766,
+   "ort_ms": 14.132131000224035,
+   "runs": 100,
+   "layers": [
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 111392,
+     "ms": 0.03
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 9x9/1",
+     "macs": 15925248,
+     "bytes": 339968,
+     "ms": 0.896
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 532576,
+     "ms": 0.017
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 4718592,
+     "bytes": 420032,
+     "ms": 0.285
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 279072,
+     "ms": 0.009
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 9437184,
+     "bytes": 316032,
+     "ms": 0.553
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 279072,
+     "ms": 0.009
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 9437184,
+     "bytes": 447104,
+     "ms": 0.567
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 279072,
+     "ms": 0.009
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 9437184,
+     "bytes": 316032,
+     "ms": 0.554
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 279072,
+     "ms": 0.009
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 9437184,
+     "bytes": 447104,
+     "ms": 0.557
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 279072,
+     "ms": 0.009
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 9437184,
+     "bytes": 316032,
+     "ms": 0.548
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 279072,
+     "ms": 0.008
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 9437184,
+     "bytes": 447104,
+     "ms": 0.56
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 655376,
+     "ms": 0.128
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1081888,
+     "ms": 0.197
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 18874368,
+     "bytes": 838208,
+     "ms": 1.127
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 593952,
+     "ms": 0.035
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 9x9/1",
+     "macs": 15925248,
+     "bytes": 396492,
+     "ms": 1.677
+    }
+   ]
+  },
+  {
+   "name": "nt_scratch_johnson_ds_w32_d3",
+   "macs": 33439744,
+   "flops": 66879488,
+   "bytes": 11980636,
+   "weight_bytes": 61184,
+   "arena_bytes": 1344000,
+   "compiled_ms": 3.937,
+   "ort_ms": 6.969639999852006,
+   "runs": 100,
+   "layers": [
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 111392,
+     "ms": 0.008
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 9x9/1",
+     "macs": 15925248,
+     "bytes": 339968,
+     "ms": 0.911
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 532576,
+     "ms": 0.018
+    },
+    {
+     "op": "Conv",
+     "kernel": "dwconv 3x3/2",
+     "macs": 147456,
+     "bytes": 336576,
+     "ms": 0.045
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 1x1/1",
+     "macs": 524288,
+     "bytes": 198784,
+     "ms": 0.038
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 279072,
+     "ms": 0.008
+    },
+    {
+     "op": "Conv",
+     "kernel": "dwconv 3x3/1",
+     "macs": 294912,
+     "bytes": 280320,
+     "ms": 0.06
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 1x1/1",
+     "macs": 1048576,
+     "bytes": 266368,
+     "ms": 0.067
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 279072,
+     "ms": 0.008
+    },
+    {
+     "op": "Conv",
+     "kernel": "dwconv 3x3/1",
+     "macs": 294912,
+     "bytes": 280320,
+     "ms": 0.06
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 1x1/1 +res",
+     "macs": 1048576,
+     "bytes": 397440,
+     "ms": 0.076
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 279072,
+     "ms": 0.008
+    },
+    {
+     "op": "Conv",
+     "kernel": "dwconv 3x3/1",
+     "macs": 294912,
+     "bytes": 280320,
+     "ms": 0.06
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 1x1/1",
+     "macs": 1048576,
+     "bytes": 266368,
+     "ms": 0.065
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 279072,
+     "ms": 0.008
+    },
+    {
+     "op": "Conv",
+     "kernel": "dwconv 3x3/1",
+     "macs": 294912,
+     "bytes": 280320,
+     "ms": 0.06
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 1x1/1 +res",
+     "macs": 1048576,
+     "bytes": 397440,
+     "ms": 0.074
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 279072,
+     "ms": 0.009
+    },
+    {
+     "op": "Conv",
+     "kernel": "dwconv 3x3/1",
+     "macs": 294912,
+     "bytes": 280320,
+     "ms": 0.059
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 1x1/1",
+     "macs": 1048576,
+     "bytes": 266368,
+     "ms": 0.066
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 279072,
+     "ms": 0.008
+    },
+    {
+     "op": "Conv",
+     "kernel": "dwconv 3x3/1",
+     "macs": 294912,
+     "bytes": 280320,
+     "ms": 0.059
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 1x1/1 +res",
+     "macs": 1048576,
+     "bytes": 397440,
+     "ms": 0.072
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 655376,
+     "ms": 0.115
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1081888,
+     "ms": 0.232
+    },
+    {
+     "op": "Conv",
+     "kernel": "dwconv 3x3/1",
+     "macs": 1179648,
+     "bytes": 1083136,
+     "ms": 0.282
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 1x1/1",
+     "macs": 2097152,
+     "bytes": 788544,
+     "ms": 0.278
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 593952,
+     "ms": 0.089
+    },
+    {
+     "op": "Conv",
+     "kernel": "dwconv 9x9/1",
+     "macs": 5308416,
+     "bytes": 599168,
+     "ms": 0.979
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 1x1/1",
+     "macs": 196608,
+     "bytes": 311500,
+     "ms": 0.143
+    }
+   ]
+  },
+  {
+   "name": "klein_s",
+   "macs": 107347968,
+   "flops": 214695936,
+   "bytes": 9955148,
+   "weight_bytes": 829056,
+   "arena_bytes": 2016000,
+   "compiled_ms": 8.029,
+   "ort_ms": 12.358747999996922,
+   "runs": 100,
+   "layers": [
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 101456,
+     "ms": 0.03
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 1769472,
+     "bytes": 316208,
+     "ms": 0.119
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 532576,
+     "ms": 0.017
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 4718592,
+     "bytes": 420032,
+     "ms": 0.299
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 270496,
+     "ms": 0.01
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 4718592,
+     "bytes": 278912,
+     "ms": 0.33
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 148512,
+     "ms": 0.04
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 9437184,
+     "bytes": 296192,
+     "ms": 0.66
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 148512,
+     "ms": 0.026
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 9437184,
+     "bytes": 361728,
+     "ms": 0.677
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 148512,
+     "ms": 0.015
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 9437184,
+     "bytes": 296192,
+     "ms": 0.652
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 148512,
+     "ms": 0.012
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 9437184,
+     "bytes": 361728,
+     "ms": 0.653
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 327696,
+     "ms": 0.176
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 837152,
+     "ms": 0.208
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 28311552,
+     "bytes": 685696,
+     "ms": 1.767
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 655376,
+     "ms": 0.179
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1622816,
+     "ms": 0.387
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 28311552,
+     "bytes": 1126208,
+     "ms": 1.775
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 540960,
+     "ms": 0.066
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 1769472,
+     "bytes": 329676,
+     "ms": 0.239
+    }
+   ]
+  },
+  {
+   "name": "klein_m",
+   "macs": 497811456,
+   "flops": 995622912,
+   "bytes": 23847180,
+   "weight_bytes": 4478400,
+   "arena_bytes": 4032000,
+   "compiled_ms": 36.594,
+   "ort_ms": 45.71652249978797,
+   "runs": 40,
+   "layers": [
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 101456,
+     "ms": 0.012
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 3538944,
+     "bytes": 580144,
+     "ms": 0.239
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1065120,
+     "ms": 0.082
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 18874368,
+     "bytes": 876928,
+     "ms": 1.28
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 540960,
+     "ms": 0.077
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 18874368,
+     "bytes": 705280,
+     "ms": 1.444
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.031
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 37748736,
+     "bytes": 887296,
+     "ms": 2.695
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.045
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 37748736,
+     "bytes": 1018368,
+     "ms": 2.713
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.039
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 37748736,
+     "bytes": 887296,
+     "ms": 2.679
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.042
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 37748736,
+     "bytes": 1018368,
+     "ms": 2.734
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.044
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 37748736,
+     "bytes": 887296,
+     "ms": 2.646
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.039
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 37748736,
+     "bytes": 1018368,
+     "ms": 2.709
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 655376,
+     "ms": 0.181
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1674272,
+     "ms": 0.375
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 113246208,
+     "bytes": 1592576,
+     "ms": 7.586
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 1310736,
+     "ms": 0.372
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 3245600,
+     "ms": 0.796
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 113246208,
+     "bytes": 2307712,
+     "ms": 7.048
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1081888,
+     "ms": 0.25
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 3538944,
+     "bytes": 610188,
+     "ms": 0.468
+    }
+   ]
+  },
+  {
+   "name": "aa_wood_l",
+   "macs": 1454505984,
+   "flops": 2909011968,
+   "bytes": 48282892,
+   "weight_bytes": 15374080,
+   "arena_bytes": 6048000,
+   "compiled_ms": 111.162,
+   "ort_ms": 126.00573000008808,
+   "runs": 13,
+   "layers": [
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 101456,
+     "ms": 0.013
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 5308416,
+     "bytes": 844080,
+     "ms": 0.374
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1597664,
+     "ms": 0.336
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 42467328,
+     "bytes": 1370688,
+     "ms": 2.93
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 811424,
+     "ms": 0.268
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 42467328,
+     "bytes": 1279104,
+     "ms": 3.504
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.08
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 1773312,
+     "ms": 6.253
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.087
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 1969920,
+     "ms": 6.424
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.085
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 1773312,
+     "ms": 6.238
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.085
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 1969920,
+     "ms": 6.363
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.081
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 1773312,
+     "ms": 6.269
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.086
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 1969920,
+     "ms": 6.429
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.084
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 1773312,
+     "ms": 6.265
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.081
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 1969920,
+     "ms": 7.155
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.086
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 1773312,
+     "ms": 6.243
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.086
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 1969920,
+     "ms": 6.421
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 983056,
+     "ms": 0.274
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 2511392,
+     "ms": 0.584
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 254803968,
+     "bytes": 2720640,
+     "ms": 20.083
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 1966096,
+     "ms": 0.55
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 4868384,
+     "ms": 1.165
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 254803968,
+     "bytes": 3544512,
+     "ms": 16.237
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1622816,
+     "ms": 0.398
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 5308416,
+     "bytes": 890700,
+     "ms": 0.638
+    }
+   ]
+  },
+  {
+   "name": "lego_attn_m",
+   "macs": 915144704,
+   "flops": 1830289408,
+   "bytes": 79262972,
+   "weight_bytes": 19546688,
+   "arena_bytes": 4032000,
+   "compiled_ms": 143.361,
+   "ort_ms": 89.76668400009657,
+   "runs": 21,
+   "layers": [
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 101456,
+     "ms": 0.011
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 3538944,
+     "bytes": 580144,
+     "ms": 0.245
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1065120,
+     "ms": 0.091
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 18874368,
+     "bytes": 876928,
+     "ms": 1.25
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 558112,
+     "ms": 0.042
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 37748736,
+     "bytes": 705792,
+     "ms": 2.323
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 558112,
+     "ms": 0.056
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 37748736,
+     "bytes": 967936,
+     "ms": 2.388
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 540960,
+     "ms": 0.165
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 18874368,
+     "bytes": 705280,
+     "ms": 1.412
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.03
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 37748736,
+     "bytes": 887296,
+     "ms": 2.629
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.043
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 37748736,
+     "bytes": 1018368,
+     "ms": 2.732
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 279072,
+     "ms": 0.069
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 18874368,
+     "bytes": 1394176,
+     "ms": 2.2
+    },
+    {
+     "op": "ToNCHW",
+     "kernel": "layout NHWC->NCHW",
+     "macs": 0,
+     "bytes": 131072,
+     "ms": 0.078
+    },
+    {
+     "op": "Transpose",
+     "kernel": "transpose (strided copy)",
+     "macs": 0,
+     "bytes": 131072,
+     "ms": 0.084
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 196608,
+     "ms": 0.04
+    },
+    {
+     "op": "LayerNormalization",
+     "kernel": "layernorm",
+     "macs": 0,
+     "bytes": 133120,
+     "ms": 0.048
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 12582912,
+     "bytes": 1048576,
+     "ms": 3.163
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 396288,
+     "ms": 0.057
+    },
+    {
+     "op": "Transpose",
+     "kernel": "transpose (strided copy)",
+     "macs": 0,
+     "bytes": 393216,
+     "ms": 0.058
+    },
+    {
+     "op": "Split",
+     "kernel": "split (strided copy)",
+     "macs": 0,
+     "bytes": 393228,
+     "ms": 0.059
+    },
+    {
+     "op": "Transpose",
+     "kernel": "transpose (strided copy)",
+     "macs": 0,
+     "bytes": 131072,
+     "ms": 0.035
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 1048576,
+     "bytes": 262144,
+     "ms": 0.141
+    },
+    {
+     "op": "ToNHWC",
+     "kernel": "layout NCHW->NHWC",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.017
+    },
+    {
+     "op": "ChannelAffine",
+     "kernel": "channel affine",
+     "macs": 0,
+     "bytes": 262208,
+     "ms": 0.014
+    },
+    {
+     "op": "ToNCHW",
+     "kernel": "layout NHWC->NCHW",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.067
+    },
+    {
+     "op": "Softmax",
+     "kernel": "softmax",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.173
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 1048576,
+     "bytes": 262144,
+     "ms": 0.128
+    },
+    {
+     "op": "Transpose",
+     "kernel": "transpose (strided copy)",
+     "macs": 0,
+     "bytes": 131072,
+     "ms": 0.009
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 4194304,
+     "bytes": 393216,
+     "ms": 0.842
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 132096,
+     "ms": 0.011
+    },
+    {
+     "op": "Add",
+     "kernel": "add",
+     "macs": 0,
+     "bytes": 196608,
+     "ms": 0.022
+    },
+    {
+     "op": "LayerNormalization",
+     "kernel": "layernorm",
+     "macs": 0,
+     "bytes": 133120,
+     "ms": 0.033
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 16777216,
+     "bytes": 1376256,
+     "ms": 8.948
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 528384,
+     "ms": 0.065
+    },
+    {
+     "op": "Div",
+     "kernel": "div scalar",
+     "macs": 0,
+     "bytes": 524292,
+     "ms": 0.094
+    },
+    {
+     "op": "Erf",
+     "kernel": "erf",
+     "macs": 0,
+     "bytes": 524288,
+     "ms": 0.511
+    },
+    {
+     "op": "Add",
+     "kernel": "add scalar",
+     "macs": 0,
+     "bytes": 524292,
+     "ms": 0.021
+    },
+    {
+     "op": "Mul",
+     "kernel": "mul",
+     "macs": 0,
+     "bytes": 786432,
+     "ms": 0.033
+    },
+    {
+     "op": "Mul",
+     "kernel": "mul scalar",
+     "macs": 0,
+     "bytes": 524292,
+     "ms": 0.015
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 16777216,
+     "bytes": 1376256,
+     "ms": 7.756
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 132096,
+     "ms": 0.019
+    },
+    {
+     "op": "Add",
+     "kernel": "add",
+     "macs": 0,
+     "bytes": 196608,
+     "ms": 0.034
+    },
+    {
+     "op": "LayerNormalization",
+     "kernel": "layernorm",
+     "macs": 0,
+     "bytes": 133120,
+     "ms": 0.033
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 12582912,
+     "bytes": 1048576,
+     "ms": 3.215
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 396288,
+     "ms": 0.059
+    },
+    {
+     "op": "Transpose",
+     "kernel": "transpose (strided copy)",
+     "macs": 0,
+     "bytes": 393216,
+     "ms": 0.056
+    },
+    {
+     "op": "Split",
+     "kernel": "split (strided copy)",
+     "macs": 0,
+     "bytes": 393228,
+     "ms": 0.062
+    },
+    {
+     "op": "Transpose",
+     "kernel": "transpose (strided copy)",
+     "macs": 0,
+     "bytes": 131072,
+     "ms": 0.029
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 1048576,
+     "bytes": 262144,
+     "ms": 0.14
+    },
+    {
+     "op": "ToNHWC",
+     "kernel": "layout NCHW->NHWC",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.018
+    },
+    {
+     "op": "ChannelAffine",
+     "kernel": "channel affine",
+     "macs": 0,
+     "bytes": 262208,
+     "ms": 0.014
+    },
+    {
+     "op": "ToNCHW",
+     "kernel": "layout NHWC->NCHW",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.066
+    },
+    {
+     "op": "Softmax",
+     "kernel": "softmax",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.171
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 1048576,
+     "bytes": 262144,
+     "ms": 0.127
+    },
+    {
+     "op": "Transpose",
+     "kernel": "transpose (strided copy)",
+     "macs": 0,
+     "bytes": 131072,
+     "ms": 0.009
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 4194304,
+     "bytes": 393216,
+     "ms": 0.835
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 132096,
+     "ms": 0.01
+    },
+    {
+     "op": "Add",
+     "kernel": "add",
+     "macs": 0,
+     "bytes": 196608,
+     "ms": 0.021
+    },
+    {
+     "op": "LayerNormalization",
+     "kernel": "layernorm",
+     "macs": 0,
+     "bytes": 133120,
+     "ms": 0.033
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 16777216,
+     "bytes": 1376256,
+     "ms": 8.614
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 528384,
+     "ms": 0.066
+    },
+    {
+     "op": "Div",
+     "kernel": "div scalar",
+     "macs": 0,
+     "bytes": 524292,
+     "ms": 0.097
+    },
+    {
+     "op": "Erf",
+     "kernel": "erf",
+     "macs": 0,
+     "bytes": 524288,
+     "ms": 0.505
+    },
+    {
+     "op": "Add",
+     "kernel": "add scalar",
+     "macs": 0,
+     "bytes": 524292,
+     "ms": 0.021
+    },
+    {
+     "op": "Mul",
+     "kernel": "mul",
+     "macs": 0,
+     "bytes": 786432,
+     "ms": 0.033
+    },
+    {
+     "op": "Mul",
+     "kernel": "mul scalar",
+     "macs": 0,
+     "bytes": 524292,
+     "ms": 0.015
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 16777216,
+     "bytes": 1376256,
+     "ms": 8.155
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 132096,
+     "ms": 0.018
+    },
+    {
+     "op": "Add",
+     "kernel": "add",
+     "macs": 0,
+     "bytes": 196608,
+     "ms": 0.035
+    },
+    {
+     "op": "LayerNormalization",
+     "kernel": "layernorm",
+     "macs": 0,
+     "bytes": 133120,
+     "ms": 0.034
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 12582912,
+     "bytes": 1048576,
+     "ms": 3.174
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 396288,
+     "ms": 0.061
+    },
+    {
+     "op": "Transpose",
+     "kernel": "transpose (strided copy)",
+     "macs": 0,
+     "bytes": 393216,
+     "ms": 0.057
+    },
+    {
+     "op": "Split",
+     "kernel": "split (strided copy)",
+     "macs": 0,
+     "bytes": 393228,
+     "ms": 0.058
+    },
+    {
+     "op": "Transpose",
+     "kernel": "transpose (strided copy)",
+     "macs": 0,
+     "bytes": 131072,
+     "ms": 0.034
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 1048576,
+     "bytes": 262144,
+     "ms": 0.142
+    },
+    {
+     "op": "ToNHWC",
+     "kernel": "layout NCHW->NHWC",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.017
+    },
+    {
+     "op": "ChannelAffine",
+     "kernel": "channel affine",
+     "macs": 0,
+     "bytes": 262208,
+     "ms": 0.014
+    },
+    {
+     "op": "ToNCHW",
+     "kernel": "layout NHWC->NCHW",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.067
+    },
+    {
+     "op": "Softmax",
+     "kernel": "softmax",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.172
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 1048576,
+     "bytes": 262144,
+     "ms": 0.125
+    },
+    {
+     "op": "Transpose",
+     "kernel": "transpose (strided copy)",
+     "macs": 0,
+     "bytes": 131072,
+     "ms": 0.009
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 4194304,
+     "bytes": 393216,
+     "ms": 0.833
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 132096,
+     "ms": 0.01
+    },
+    {
+     "op": "Add",
+     "kernel": "add",
+     "macs": 0,
+     "bytes": 196608,
+     "ms": 0.021
+    },
+    {
+     "op": "LayerNormalization",
+     "kernel": "layernorm",
+     "macs": 0,
+     "bytes": 133120,
+     "ms": 0.034
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 16777216,
+     "bytes": 1376256,
+     "ms": 8.671
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 528384,
+     "ms": 0.065
+    },
+    {
+     "op": "Div",
+     "kernel": "div scalar",
+     "macs": 0,
+     "bytes": 524292,
+     "ms": 0.096
+    },
+    {
+     "op": "Erf",
+     "kernel": "erf",
+     "macs": 0,
+     "bytes": 524288,
+     "ms": 0.507
+    },
+    {
+     "op": "Add",
+     "kernel": "add scalar",
+     "macs": 0,
+     "bytes": 524292,
+     "ms": 0.022
+    },
+    {
+     "op": "Mul",
+     "kernel": "mul",
+     "macs": 0,
+     "bytes": 786432,
+     "ms": 0.033
+    },
+    {
+     "op": "Mul",
+     "kernel": "mul scalar",
+     "macs": 0,
+     "bytes": 524292,
+     "ms": 0.014
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 16777216,
+     "bytes": 1376256,
+     "ms": 7.955
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 132096,
+     "ms": 0.019
+    },
+    {
+     "op": "Add",
+     "kernel": "add",
+     "macs": 0,
+     "bytes": 196608,
+     "ms": 0.034
+    },
+    {
+     "op": "LayerNormalization",
+     "kernel": "layernorm",
+     "macs": 0,
+     "bytes": 133120,
+     "ms": 0.033
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 12582912,
+     "bytes": 1048576,
+     "ms": 3.15
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 396288,
+     "ms": 0.059
+    },
+    {
+     "op": "Transpose",
+     "kernel": "transpose (strided copy)",
+     "macs": 0,
+     "bytes": 393216,
+     "ms": 0.056
+    },
+    {
+     "op": "Split",
+     "kernel": "split (strided copy)",
+     "macs": 0,
+     "bytes": 393228,
+     "ms": 0.059
+    },
+    {
+     "op": "Transpose",
+     "kernel": "transpose (strided copy)",
+     "macs": 0,
+     "bytes": 131072,
+     "ms": 0.034
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 1048576,
+     "bytes": 262144,
+     "ms": 0.141
+    },
+    {
+     "op": "ToNHWC",
+     "kernel": "layout NCHW->NHWC",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.017
+    },
+    {
+     "op": "ChannelAffine",
+     "kernel": "channel affine",
+     "macs": 0,
+     "bytes": 262208,
+     "ms": 0.015
+    },
+    {
+     "op": "ToNCHW",
+     "kernel": "layout NHWC->NCHW",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.067
+    },
+    {
+     "op": "Softmax",
+     "kernel": "softmax",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.172
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 1048576,
+     "bytes": 262144,
+     "ms": 0.126
+    },
+    {
+     "op": "Transpose",
+     "kernel": "transpose (strided copy)",
+     "macs": 0,
+     "bytes": 131072,
+     "ms": 0.009
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 4194304,
+     "bytes": 393216,
+     "ms": 0.839
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 132096,
+     "ms": 0.01
+    },
+    {
+     "op": "Add",
+     "kernel": "add",
+     "macs": 0,
+     "bytes": 196608,
+     "ms": 0.022
+    },
+    {
+     "op": "LayerNormalization",
+     "kernel": "layernorm",
+     "macs": 0,
+     "bytes": 133120,
+     "ms": 0.034
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 16777216,
+     "bytes": 1376256,
+     "ms": 8.845
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 528384,
+     "ms": 0.065
+    },
+    {
+     "op": "Div",
+     "kernel": "div scalar",
+     "macs": 0,
+     "bytes": 524292,
+     "ms": 0.097
+    },
+    {
+     "op": "Erf",
+     "kernel": "erf",
+     "macs": 0,
+     "bytes": 524288,
+     "ms": 0.504
+    },
+    {
+     "op": "Add",
+     "kernel": "add scalar",
+     "macs": 0,
+     "bytes": 524292,
+     "ms": 0.02
+    },
+    {
+     "op": "Mul",
+     "kernel": "mul",
+     "macs": 0,
+     "bytes": 786432,
+     "ms": 0.034
+    },
+    {
+     "op": "Mul",
+     "kernel": "mul scalar",
+     "macs": 0,
+     "bytes": 524292,
+     "ms": 0.014
+    },
+    {
+     "op": "MatMul",
+     "kernel": "matmul",
+     "macs": 16777216,
+     "bytes": 1376256,
+     "ms": 7.921
+    },
+    {
+     "op": "Add",
+     "kernel": "add broadcast",
+     "macs": 0,
+     "bytes": 132096,
+     "ms": 0.018
+    },
+    {
+     "op": "Add",
+     "kernel": "add",
+     "macs": 0,
+     "bytes": 196608,
+     "ms": 0.033
+    },
+    {
+     "op": "LayerNormalization",
+     "kernel": "layernorm",
+     "macs": 0,
+     "bytes": 133120,
+     "ms": 0.034
+    },
+    {
+     "op": "Transpose",
+     "kernel": "transpose (strided copy)",
+     "macs": 0,
+     "bytes": 131072,
+     "ms": 0.094
+    },
+    {
+     "op": "ToNHWC",
+     "kernel": "layout NCHW->NHWC",
+     "macs": 0,
+     "bytes": 131072,
+     "ms": 0.004
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 327696,
+     "ms": 0.084
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 890912,
+     "ms": 0.165
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 113246208,
+     "bytes": 2398720,
+     "ms": 10.255
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.073
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 37748736,
+     "bytes": 887296,
+     "ms": 2.611
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.035
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 37748736,
+     "bytes": 1018368,
+     "ms": 2.715
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 655376,
+     "ms": 0.183
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1674272,
+     "ms": 0.361
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 113246208,
+     "bytes": 1592576,
+     "ms": 7.476
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 558112,
+     "ms": 0.106
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 37748736,
+     "bytes": 705792,
+     "ms": 2.298
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 558112,
+     "ms": 0.038
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 37748736,
+     "bytes": 967936,
+     "ms": 2.323
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 1310736,
+     "ms": 0.357
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 3245600,
+     "ms": 0.899
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 113246208,
+     "bytes": 2307712,
+     "ms": 6.97
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1081888,
+     "ms": 0.243
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 3538944,
+     "bytes": 610188,
+     "ms": 0.467
+    }
+   ]
+  },
+  {
+   "name": "adain_64",
+   "macs": 1977126912,
+   "flops": 3954253824,
+   "bytes": 66577676,
+   "weight_bytes": 28079744,
+   "arena_bytes": 2163712,
+   "compiled_ms": 164.779,
+   "ort_ms": 175.85510950016214,
+   "runs": 10,
+   "layers": [
+    {
+     "op": "Conv",
+     "kernel": "conv2d 1x1/1",
+     "macs": 36864,
+     "bytes": 98352,
+     "ms": 0.023
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 101456,
+     "ms": 0.008
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 7077888,
+     "bytes": 1108016,
+     "ms": 0.49
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 2163744,
+     "ms": 0.595
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 150994944,
+     "bytes": 2311424,
+     "ms": 9.287
+    },
+    {
+     "op": "MaxPool",
+     "kernel": "maxpool 2x2/2",
+     "macs": 0,
+     "bytes": 1310720,
+     "ms": 0.465
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 558112,
+     "ms": 0.127
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 75497472,
+     "bytes": 1115648,
+     "ms": 4.647
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1116192,
+     "ms": 0.216
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 150994944,
+     "bytes": 1706496,
+     "ms": 9.68
+    },
+    {
+     "op": "MaxPool",
+     "kernel": "maxpool 2x2/2",
+     "macs": 0,
+     "bytes": 655360,
+     "ms": 0.174
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 296992,
+     "ms": 0.058
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 75497472,
+     "bytes": 1608704,
+     "ms": 5.548
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 593952,
+     "ms": 0.119
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 150994944,
+     "bytes": 2954240,
+     "ms": 14.009
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 593952,
+     "ms": 0.114
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 150994944,
+     "bytes": 2954240,
+     "ms": 14.274
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 593952,
+     "ms": 0.114
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 150994944,
+     "bytes": 2954240,
+     "ms": 13.966
+    },
+    {
+     "op": "MaxPool",
+     "kernel": "maxpool 2x2/2",
+     "macs": 0,
+     "bytes": 327680,
+     "ms": 0.107
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 167968,
+     "ms": 0.025
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 75497472,
+     "bytes": 4954112,
+     "ms": 7.243
+    },
+    {
+     "op": "ToNCHW",
+     "kernel": "layout NHWC->NCHW",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.176
+    },
+    {
+     "op": "ReduceMean",
+     "kernel": "reducemean",
+     "macs": 0,
+     "bytes": 133120,
+     "ms": 0.067
+    },
+    {
+     "op": "ReduceMean",
+     "kernel": "reducemean",
+     "macs": 0,
+     "bytes": 133120,
+     "ms": 0.066
+    },
+    {
+     "op": "Sub",
+     "kernel": "sub broadcast",
+     "macs": 0,
+     "bytes": 264192,
+     "ms": 0.08
+    },
+    {
+     "op": "Mul",
+     "kernel": "mul",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.039
+    },
+    {
+     "op": "ReduceMean",
+     "kernel": "reducemean",
+     "macs": 0,
+     "bytes": 133120,
+     "ms": 0.067
+    },
+    {
+     "op": "ToNHWC",
+     "kernel": "layout NCHW->NHWC",
+     "macs": 0,
+     "bytes": 4096,
+     "ms": 0.001
+    },
+    {
+     "op": "ChannelAffine",
+     "kernel": "channel affine",
+     "macs": 0,
+     "bytes": 8192,
+     "ms": 0.002
+    },
+    {
+     "op": "Sqrt",
+     "kernel": "sqrt",
+     "macs": 0,
+     "bytes": 4096,
+     "ms": 0.001
+    },
+    {
+     "op": "ChannelAffine",
+     "kernel": "channel affine",
+     "macs": 0,
+     "bytes": 8192,
+     "ms": 0.002
+    },
+    {
+     "op": "Sub",
+     "kernel": "sub broadcast",
+     "macs": 0,
+     "bytes": 264192,
+     "ms": 0.081
+    },
+    {
+     "op": "ToNCHW",
+     "kernel": "layout NHWC->NCHW",
+     "macs": 0,
+     "bytes": 4096,
+     "ms": 0.0
+    },
+    {
+     "op": "Div",
+     "kernel": "div broadcast",
+     "macs": 0,
+     "bytes": 264192,
+     "ms": 0.039
+    },
+    {
+     "op": "ToNHWC",
+     "kernel": "layout NCHW->NHWC",
+     "macs": 0,
+     "bytes": 262144,
+     "ms": 0.003
+    },
+    {
+     "op": "ChannelAffine",
+     "kernel": "channel affine",
+     "macs": 0,
+     "bytes": 266240,
+     "ms": 0.019
+    },
+    {
+     "op": "ChannelAffine",
+     "kernel": "channel affine",
+     "macs": 0,
+     "bytes": 266240,
+     "ms": 0.013
+    },
+    {
+     "op": "Add",
+     "kernel": "add",
+     "macs": 0,
+     "bytes": 393216,
+     "ms": 0.02
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 335904,
+     "ms": 0.014
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 75497472,
+     "bytes": 4989952,
+     "ms": 7.187
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 327696,
+     "ms": 0.09
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 593952,
+     "ms": 0.092
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 150994944,
+     "bytes": 2954240,
+     "ms": 14.132
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 593952,
+     "ms": 0.11
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 150994944,
+     "bytes": 2954240,
+     "ms": 14.02
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 593952,
+     "ms": 0.111
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 150994944,
+     "bytes": 2954240,
+     "ms": 14.195
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 593952,
+     "ms": 0.115
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 75497472,
+     "bytes": 1643008,
+     "ms": 6.983
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 655376,
+     "ms": 0.18
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1116192,
+     "ms": 0.206
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 150994944,
+     "bytes": 1706496,
+     "ms": 9.427
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1116192,
+     "ms": 0.24
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 75497472,
+     "bytes": 1149184,
+     "ms": 4.696
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 1310736,
+     "ms": 0.361
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 2163744,
+     "ms": 0.528
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 150994944,
+     "bytes": 2311424,
+     "ms": 9.225
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 2163744,
+     "ms": 0.614
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 7077888,
+     "bytes": 1171212,
+     "ms": 0.75
+    }
+   ]
+  },
+  {
+   "name": "field_deep_l",
+   "macs": 3216900096,
+   "flops": 6433800192,
+   "bytes": 157584620,
+   "weight_bytes": 101661440,
+   "arena_bytes": 6048000,
+   "compiled_ms": 270.905,
+   "ort_ms": 276.7464285002461,
+   "runs": 6,
+   "layers": [
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 101456,
+     "ms": 0.014
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 5308416,
+     "bytes": 844080,
+     "ms": 0.365
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1597664,
+     "ms": 0.387
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 42467328,
+     "bytes": 1370688,
+     "ms": 2.989
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 837152,
+     "ms": 0.157
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 1169280,
+     "ms": 5.423
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 837152,
+     "ms": 0.15
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 1562496,
+     "ms": 5.346
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 837152,
+     "ms": 0.145
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 1169280,
+     "ms": 5.246
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 837152,
+     "ms": 0.133
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 1562496,
+     "ms": 5.378
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 811424,
+     "ms": 0.263
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 42467328,
+     "bytes": 1279104,
+     "ms": 3.509
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.073
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 1773312,
+     "ms": 6.259
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.081
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 1969920,
+     "ms": 6.639
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.088
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 1773312,
+     "ms": 6.237
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.085
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 1969920,
+     "ms": 6.492
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 418592,
+     "ms": 0.12
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 42467328,
+     "bytes": 2976000,
+     "ms": 4.937
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 251936,
+     "ms": 0.056
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 5561856,
+     "ms": 8.383
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 251936,
+     "ms": 0.056
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 5660160,
+     "ms": 8.6
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 251936,
+     "ms": 0.053
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 5561856,
+     "ms": 8.108
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 251936,
+     "ms": 0.053
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 5660160,
+     "ms": 8.195
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 222752,
+     "ms": 0.063
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/2",
+     "macs": 21233664,
+     "bytes": 5458944,
+     "ms": 2.767
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 79904,
+     "ms": 0.039
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 21233664,
+     "bytes": 5389824,
+     "ms": 2.937
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 79904,
+     "ms": 0.04
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 21233664,
+     "bytes": 5414400,
+     "ms": 2.69
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 79904,
+     "ms": 0.035
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 21233664,
+     "bytes": 5389824,
+     "ms": 2.649
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 79904,
+     "ms": 0.034
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 21233664,
+     "bytes": 5414400,
+     "ms": 2.695
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 122896,
+     "ms": 0.049
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 503840,
+     "ms": 0.097
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 169869312,
+     "bytes": 11023872,
+     "ms": 18.466
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 251936,
+     "ms": 0.059
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 5561856,
+     "ms": 8.494
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 251936,
+     "ms": 0.053
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 5660160,
+     "ms": 8.22
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 251936,
+     "ms": 0.052
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 5561856,
+     "ms": 8.441
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 251936,
+     "ms": 0.057
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 5660160,
+     "ms": 9.507
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 491536,
+     "ms": 0.147
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1336352,
+     "ms": 0.277
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 254803968,
+     "bytes": 4925184,
+     "ms": 24.203
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.098
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 1773312,
+     "ms": 6.383
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.086
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 1969920,
+     "ms": 6.595
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.084
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 1773312,
+     "ms": 6.287
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 445472,
+     "ms": 0.085
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 1969920,
+     "ms": 6.514
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 983056,
+     "ms": 0.272
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 2511392,
+     "ms": 0.603
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 254803968,
+     "bytes": 2720640,
+     "ms": 20.266
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 837152,
+     "ms": 0.185
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 1169280,
+     "ms": 5.241
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 837152,
+     "ms": 0.135
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 1562496,
+     "ms": 5.351
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 837152,
+     "ms": 0.146
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 84934656,
+     "bytes": 1169280,
+     "ms": 5.379
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 837152,
+     "ms": 0.147
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1 +res",
+     "macs": 84934656,
+     "bytes": 1562496,
+     "ms": 5.451
+    },
+    {
+     "op": "Resize",
+     "kernel": "resize nearest (asymmetric)",
+     "macs": 0,
+     "bytes": 1966096,
+     "ms": 0.564
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 4868384,
+     "ms": 1.234
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 254803968,
+     "bytes": 3544512,
+     "ms": 16.155
+    },
+    {
+     "op": "Pad",
+     "kernel": "pad",
+     "macs": 0,
+     "bytes": 1622816,
+     "ms": 0.405
+    },
+    {
+     "op": "Conv",
+     "kernel": "conv2d 3x3/1",
+     "macs": 5308416,
+     "bytes": 890700,
+     "ms": 0.607
+    }
+   ]
+  }
+ ]
+}

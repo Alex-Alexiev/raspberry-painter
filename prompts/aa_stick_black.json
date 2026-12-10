@@ -1,0 +1,9 @@
+{
+ "style": "All-black sticks",
+ "raw": true,
+ "prompt": "Replace every person with a bold black stick figure (a circle head and thick straight lines for the body, arms and legs) in the same place, at the same size and in the same pose. Everything else in the photo becomes pure white: no background, no objects, no shadows. A photo with no people becomes an empty white image.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-28 (prompts/aa_trial8.json stick_black)"
+}

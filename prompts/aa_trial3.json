@@ -1,0 +1,8 @@
+{
+ "rasp_plain":  ["Plain swap", "Replace each person's head with a giant ripe red raspberry, the same size and position as their head. Keep their bodies, clothing, poses and the background exactly the same.", ""],
+ "rasp_edit":   ["Photo edit", "Photo edit: every person now has a large glossy red raspberry instead of a head, with visible round drupelets and a small green leafy stem on top, sitting on their neck. Everything else in the photo is unchanged.", ""],
+ "rasp_face":   ["Raspberry with a face", "Turn every person into a raspberry-headed character: their head becomes a round red raspberry with cute simple black eyes and a smile, keeping the same bodies, clothes, poses and background.", ""],
+ "rasp_surreal":["Surreal painting", "A surreal Magritte-style oil painting of this exact scene in which each person's head is a big red raspberry. Same people, bodies, poses, clothing and composition.", ""],
+ "rasp_cyber":  ["Cyberpunk raspberries", "Repaint this photo as an anime-style cyberpunk scene at dusk, with neon magenta and cyan signs, dark city towers and a blue sky, where every person has a giant glowing red raspberry for a head. Keep the same bodies, poses, clothing and composition.", ""],
+ "rasp_clay":   ["Claymation", "A bright claymation scene of this photo where each person is a plasticine figure with a big red raspberry for a head. Same poses, clothing and composition.", ""]
+}

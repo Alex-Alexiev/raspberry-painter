@@ -1,0 +1,9 @@
+{
+ "style": "an anime-style cyberpunk scene at dusk, with neon magenta and cyan signs, dark city towers, a blue sky and cel-shaded characters",
+ "raw": false,
+ "prompt": "Repaint this photo as an anime-style cyberpunk scene at dusk, with neon magenta and cyan signs, dark city towers, a blue sky and cel-shaded characters. Keep the same people, faces, expressions, poses, clothing and composition.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-25 (prompt trial, keep wording)"
+}

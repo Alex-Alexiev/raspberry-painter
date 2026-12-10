@@ -1,0 +1,9 @@
+{
+ "style": "a high-contrast black and white film noir comic panel, deep black shadows, stark white light, with one bold red accent colour on lips, clothing or signs",
+ "raw": false,
+ "prompt": "Repaint this photo as a high-contrast black and white film noir comic panel, deep black shadows, stark white light, with one bold red accent colour on lips, clothing or signs. Keep the same people, faces, expressions, poses, clothing and composition.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-26 (prompt trial 2, keep wording)"
+}

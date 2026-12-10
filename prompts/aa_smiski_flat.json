@@ -1,0 +1,9 @@
+{
+ "style": "Smiski: flat on white",
+ "raw": true,
+ "prompt": "Redraw this photo as simple flat illustration: every person becomes a pale mint-green Smiski figure with a round head and no face, same pose and position, with a dark green outline, on a plain light background. Remove everything that is not a person.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-28 (prompts/aa_trial9.json smiski_flat)"
+}

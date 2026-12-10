@@ -1,0 +1,9 @@
+{
+ "style": "replace the background with a field and blue sky",
+ "raw": true,
+ "prompt": "replace the background with a field and blue sky",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-19 10:17:24"
+}

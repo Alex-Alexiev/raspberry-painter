@@ -1,0 +1,5 @@
+# Laptop viewer (nt_mac_app/run_mac.sh installs these into nt_mac_app/.venv by itself). Needs a Python with Tk.
+onnxruntime
+opencv-python
+pillow
+numpy

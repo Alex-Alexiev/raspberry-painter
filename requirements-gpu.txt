@@ -1,0 +1,19 @@
+# Cluster / GPU machine: teacher (FLUX.2 klein), students, TinyNAS, evaluation. Python 3.11+.
+# The klein teacher needs a diffusers build with Flux2KleinPipeline (tested with 0.44.0.dev0, from source):
+#   pip install git+https://github.com/huggingface/diffusers
+# Tested versions: torch 2.6 (teacher) and 2.3 (students); Blackwell GPUs need a CUDA 13 torch build.
+torch>=2.3
+torchvision>=0.18
+diffusers>=0.44.0.dev0
+transformers>=4.38
+accelerate
+lpips
+onnx
+onnxruntime
+numpy
+pillow
+opencv-python
+imageio[ffmpeg]
+matplotlib
+datasets
+huggingface_hub

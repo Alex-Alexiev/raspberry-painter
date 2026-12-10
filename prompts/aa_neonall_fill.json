@@ -1,0 +1,9 @@
+{
+ "style": "Neon everything: lines + glow",
+ "raw": true,
+ "prompt": "Make this photo a dark night scene where every person and every object is outlined with bright neon light (different colour for each person, warm colours for objects) and lightly glowing inside, on a near-black background.",
+ "res": 512,
+ "steps": 4,
+ "seed": 0,
+ "saved": "2026-11-28 (prompts/aa_trial9.json neonall_fill)"
+}

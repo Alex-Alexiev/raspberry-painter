@@ -1,0 +1,13 @@
+{
+ "synthwave": ["Synthwave sunset", "", "a retro 1980s synthwave poster at night, hot pink and electric purple neon light, a glowing striped sunset and a neon grid horizon, chrome highlights, bold rim lighting on the people"],
+ "hologram":  ["Neon hologram", "", "a glowing holographic projection, bright cyan and blue neon light lines tracing every edge on a pure black background, faint digital scanlines, people rendered as luminous wireframe holograms"],
+ "pixel":     ["16-bit pixel art", "", "a 16-bit retro video game scene in chunky pixel art, a limited bright palette, crisp black pixel outlines, simple shaded sprites for the people, a colourful game background"],
+ "thermal":   ["Thermal camera", "", "a thermal infrared camera image, a false-colour heat map where warm faces and skin glow white, yellow and orange, clothes red and magenta, and the cool background deep purple and blue"],
+ "blacklight":["UV blacklight poster", "", "a fluorescent blacklight poster, vivid neon green, magenta, orange and cyan fluorescent paint glowing on a black background, bold glowing outlines on the people"],
+ "stained":   ["Stained glass", "", "a cathedral stained-glass window, bold black lead lines around flat jewel-toned glass pieces in ruby red, sapphire blue, emerald green and gold, light shining through"],
+ "deepsea":   ["Bioluminescent deep sea", "", "a dark deep-sea scene lit by bioluminescence, people glowing with teal, cyan and violet light patterns like jellyfish, glowing particles in a dark navy ocean"],
+ "lava":      ["Molten lava", "", "a dramatic fantasy scene where the people are made of dark cooled volcanic rock with glowing orange and yellow molten lava cracks, embers and a dark smoky background"],
+ "ice":       ["Ice and aurora", "", "a frozen fantasy scene where the people are carved from glowing translucent blue ice, frosty white highlights, a green and violet aurora sky behind them"],
+ "noir":      ["Noir with red accent", "", "a high-contrast black and white film noir comic panel, deep black shadows, stark white light, with one bold red accent colour on lips, clothing or signs"],
+ "cyber2":    ["Cyberpunk v2 (bright faces)", "", "an anime-style cyberpunk scene at dusk, with neon magenta and cyan signs, dark city towers, a blue sky and cel-shaded characters with brightly lit, clearly visible faces"]
+}

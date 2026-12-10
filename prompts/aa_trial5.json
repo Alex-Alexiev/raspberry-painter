@@ -1,0 +1,32 @@
+{
+ "raspw_mascot": [
+  "Raspberry mascots",
+  "Turn every person in this photo into a cute cartoon raspberry character: a round red raspberry body made of small round drupelets, a small green leafy top, simple black eyes and a happy mouth, little cartoon arms and legs, in the same pose, position and size as the person. Replace the whole background with plain pure white.",
+  ""
+ ],
+ "raspw_clothes": [
+  "Raspberry heads, same clothes",
+  "Redraw this photo as a cartoon on a plain pure white background. Every person becomes a cartoon character whose head is a round red raspberry made of small drupelets with a cute face, wearing the same clothes, in the same pose and position. Remove everything else from the background.",
+  ""
+ ],
+ "raspw_flat": [
+  "Flat sticker style",
+  "A flat 2D cartoon illustration on a pure white background: each person is drawn as a friendly raspberry mascot with bold black outlines, flat red and green colours and a simple smiling face, matching the person's pose, position and expression. No other background objects.",
+  ""
+ ],
+ "raspw_face": [
+  "Big face raspberry",
+  "Replace each person with a big cartoon raspberry character filling the same area as the person, with large expressive cartoon eyes and the same facial expression as the person, a green leaf crown on top. Plain solid white background, nothing else in the image.",
+  ""
+ ],
+ "raspw_each": [
+  "Each person, sticker (new)",
+  "Redraw this photo as a flat 2D cartoon sticker illustration on a plain white background. Replace every single person, including small people far away, with their own cute raspberry cartoon character (a round red raspberry body made of small drupelets, a green leafy top, simple black eyes and a smile, little arms and legs) at exactly the same position, size and pose as that person. Bold black outlines, flat colours, no clothing, no other objects.",
+  ""
+ ],
+ "rasp_face": [
+  "Raspberry with a face",
+  "Turn every person into a raspberry-headed character: their head becomes a round red raspberry with cute simple black eyes and a smile, keeping the same bodies, clothes, poses and background.",
+  ""
+ ]
+}
