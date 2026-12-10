@@ -13,3 +13,9 @@ Reflash checklist: in Raspberry Pi Imager set hostname `tinymlpi`, your user, SS
 hotspot) so the Pi is reachable headless; then `git clone` this repository, `bash raspberry-painter/pi/setup_pi.sh`,
 apply the two boot changes above, reboot, and `./run_pipeline.sh display --pi <user>@<pi-host>` from your laptop.
 Wi-Fi passwords are deliberately not stored here.
+
+After the 2026-12-10 reflash (user `tinyml`) two more steps were needed:
+- passwordless sudo, so the display server can be started over SSH:
+  `echo "tinyml ALL=(ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers.d/010_tinyml-nopasswd && sudo chmod 440 /etc/sudoers.d/010_tinyml-nopasswd`
+- always reconnect to the hotspot (top priority, retry forever, no Wi-Fi power saving, which dropped SSH sessions):
+  `sudo nmcli connection modify "nattang-phone" connection.autoconnect yes connection.autoconnect-priority 100 connection.autoconnect-retries 0 802-11-wireless.powersave 2`
