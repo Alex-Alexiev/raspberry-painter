@@ -13,6 +13,7 @@ import argparse
 import glob
 import io
 import json
+import re
 import os
 import subprocess
 import threading
@@ -25,11 +26,21 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 # Filename keyword -> style shown in the UI (prompts in the project's prompts/<tag>.json).
-STYLES = [("klein", "Van Gogh"), ("vangogh", "Van Gogh"), ("cartoon", "Cartoon"),
-          ("lego", "LEGO"), ("field", "Field + blue sky"), ("adain", "Starry Night (AdaIN)"), ("cyber", "Cyberpunk"),
-          ("lava", "Lava"), ("noir", "Noir"), ("paper", "Paper"), ("popart", "Pop art"), ("synthwave", "Synthwave"),
-          ("thermal", "Thermal"), ("wood", "Wood"), ("warhol", "Warhol"), ("rhead", "Raspberry heads"), ("neon", "Neon outlines"), ("smiski_dark", "Smiski (glowing, dark)"), ("smiski_keep", "Smiski (in the scene)"),
-          ("tinynas", "Van Gogh"), ("johnson", "Van Gogh"), ("distill", "Van Gogh")]   # generic names last: a style keyword wins
+# (keyword in the model file name, label on the page, prompt file in prompts/ or None). First match wins, so specific
+# keywords come before generic ones. The page shows each style's prompt from prompts/<name>.json.
+STYLES = [("smiski_dark", "Smiski: glowing figures on dark", "smiski_dark"),
+          ("smiski_keep", "Smiski: toy figures in the scene", "smiski_keep"),
+          ("klein", "Van Gogh oil painting", "klein"), ("vangogh", "Van Gogh oil painting", "klein"),
+          ("adain", "Starry Night (AdaIN reference style)", None),
+          ("cartoon", "Cartoon characters", "cartoon"), ("lego", "LEGO minifigures and bricks", "lego"),
+          ("field", "Background: field and blue sky", "field"), ("cyber", "Anime cyberpunk at dusk", "cyber"),
+          ("lava", "Molten lava people", "lava"), ("noir", "Film noir comic, red accent", "noir"),
+          ("paper", "Paper-cut collage", "paper"), ("popart", "1960s pop-art comic", "popart"),
+          ("synthwave", "1980s synthwave poster", "synthwave"), ("thermal", "Thermal camera heat map", "thermal"),
+          ("wood", "Japanese woodblock print", "wood"), ("warhol", "Warhol silkscreen portrait", "warhol"),
+          ("rhead", "Raspberry heads", "rhead"), ("neon", "Neon outlines on black", "neon"),
+          ("tinynas", "Van Gogh oil painting", "klein"), ("johnson", "Van Gogh oil painting", "klein"),
+          ("distill", "Van Gogh oil painting", "klein")]   # generic names last: a style keyword wins
 DEFAULTS = dict(model="", passthrough=False, blank=False, test_pattern=False, panel_brightness=60, brightness=0.0, contrast=1.0,
                 saturation=1.0, gamma=1.0, hue=0.0, warmth=0.0, sharpen=0.0, smoothing=0.0, mirror=True, flip=False,
                 zoom=1.0, threads=3, max_fps=30)   # 3 inference threads; core 3 is the LED refresh
@@ -39,6 +50,7 @@ RANGES = dict(panel_brightness=(1, 100), brightness=(-0.5, 0.5), contrast=(0.0, 
 
 
 EST = {}   # filled in main() from model_estimates.json
+PROMPTS = {}   # filled in main(): style label -> prompt
 
 
 def base_name(f):
@@ -76,7 +88,25 @@ def rainbow(t, size=64):
 
 def style_of(name):
     low = name.lower()
-    return next((label for key, label in STYLES if key in low), "Other")
+    return next((label for key, label, _ in STYLES if key in low), "Other")
+
+
+def load_prompts():
+    """Style label -> the teacher prompt behind it, from the repository's prompts/ (and pipeline/klein.py for Van Gogh)."""
+    root = os.path.join(HERE, "..", "..")
+    out = {}
+    for _, label, pf in STYLES:
+        if not pf or label in out:
+            continue
+        try:
+            if pf == "klein":
+                src = open(os.path.join(root, "pipeline", "klein.py")).read()
+                out[label] = "Repaint this photo as " + re.search(r'^STYLE = "(.*)"', src, re.M).group(1) + "."
+            else:
+                out[label] = json.load(open(os.path.join(root, "prompts", pf + ".json")))["prompt"]
+        except (OSError, ValueError, KeyError, AttributeError):
+            pass
+    return out
 
 
 def adjust(y, s):
@@ -190,7 +220,7 @@ class Painter:
     def state(self):
         with self.lock:
             return dict(settings=self.settings, defaults=DEFAULTS, ranges=RANGES, models=self.models,
-                        stats=dict(self.stats, input_res=self.res))
+                        prompts=PROMPTS, stats=dict(self.stats, input_res=self.res))
 
     # ---- model and camera
     def ensure_model(self, s):
@@ -394,8 +424,9 @@ def make_handler(painter):
 
 
 def main():
-    global EST
+    global EST, PROMPTS
     EST = load_estimates()
+    PROMPTS = load_prompts()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     home = os.path.expanduser("~" + os.environ.get("SUDO_USER", ""))
     repo_models = os.path.join(HERE, "..", "..", "models")      # models/ of the repository (pi/display/ -> ../../models)

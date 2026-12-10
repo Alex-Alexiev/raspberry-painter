@@ -88,6 +88,7 @@
     <section class="card">
       <h2>Style and model</h2>
       <div class="styles" id="styles"></div>
+      <div class="hint" id="prompt" style="margin:6px 0 10px"></div>
       <select id="model" aria-label="Model"></select>
       <div class="hint">Models are the .onnx files in the server's models folder.
         <button class="btn" id="rescan" style="padding:2px 8px;font-size:12px">Rescan</button></div>
@@ -133,6 +134,7 @@ const SLIDERS = ["threads", "max_fps", "panel_brightness", "brightness", "contra
 const fmt = { hue: v => `${Math.round(v)}°`, threads: v => `${v}`, max_fps: v => `${v}`, panel_brightness: v => `${v}`,
               zoom: v => `${(+v).toFixed(2)}×` };
 let state = null, pending = {}, timer = null, styleSel = null;
+let seq = 0, lastWrite = 0, menuKey = "";   // ignore polls that started before the latest change was saved
 
 const $ = id => document.getElementById(id);
 function show(v, id) { return (fmt[id] || (x => (+x).toFixed(2)))(v); }
@@ -147,8 +149,8 @@ function send(changes) {
   Object.assign(pending, changes);
   clearTimeout(timer);
   timer = setTimeout(async () => {
-    const c = pending; pending = {};
-    try { render(await api("/api/settings", c)); $("err").textContent = ""; }
+    const c = pending; pending = {}; const my = lastWrite = ++seq;
+    try { const r = await api("/api/settings", c); if (my === lastWrite) render(r); $("err").textContent = ""; }
     catch (e) { $("err").textContent = e.message; }
   }, 80);
 }
@@ -165,25 +167,35 @@ function render(s) {
   const cur = s.models.find(m => m.file === set.model);
   const styles = [...new Set(s.models.map(m => m.style))];
   if (styleSel === null || !styles.includes(styleSel)) styleSel = cur ? cur.style : styles[0];
-  $("styles").innerHTML = "";
-  for (const name of styles) {
-    const b = document.createElement("button");
-    b.className = "chip"; b.textContent = name; b.setAttribute("aria-pressed", String(name === styleSel));
-    b.onclick = () => {
-      styleSel = name;
-      const first = s.models.find(m => m.style === name);
-      if (first && (!cur || cur.style !== name)) send({ model: first.file, passthrough: false });
-      render(state);
-    };
-    $("styles").appendChild(b);
+  // Rebuild the style buttons and the model menu only when something in them changed: rebuilding them on every poll
+  // closed an open menu and could undo a choice that the server had not confirmed yet.
+  const key = JSON.stringify([styleSel, set.max_fps, s.models.map(m => [m.file, m.style, m.est_ms])]);
+  if (key !== menuKey) {
+    menuKey = key;
+    $("styles").innerHTML = "";
+    for (const name of styles) {
+      const b = document.createElement("button");
+      b.className = "chip"; b.textContent = name; b.setAttribute("aria-pressed", String(name === styleSel));
+      b.onclick = () => {
+        styleSel = name;
+        const st = state.models.find(m => m.file === state.settings.model);
+        const first = state.models.find(m => m.style === name);
+        if (first && (!st || st.style !== name)) { state.settings.model = first.file; send({ model: first.file, passthrough: false }); }
+        render(state);
+      };
+      $("styles").appendChild(b);
+    }
+    const sel = $("model");
+    sel.innerHTML = "";
+    for (const m of s.models.filter(m => m.style === styleSel)) {
+      const o = document.createElement("option");
+      o.value = m.file; o.textContent = `${m.name}  ·  ${m.mb} MB` + (m.est_ms ? `  ·  ~${Math.min(Math.round(1000 / m.est_ms), set.max_fps)} fps` : "");
+      sel.appendChild(o);
+    }
   }
   const sel = $("model");
-  sel.innerHTML = "";
-  for (const m of s.models.filter(m => m.style === styleSel)) {
-    const o = document.createElement("option");
-    o.value = m.file; o.textContent = `${m.name}  ·  ${m.mb} MB` + (m.est_ms ? `  ·  ~${Math.min(Math.round(1000 / m.est_ms), set.max_fps)} fps` : "");
-    o.selected = m.file === set.model; sel.appendChild(o);
-  }
+  if (document.activeElement !== sel && !("model" in pending) && [...sel.options].some(o => o.value === set.model)) sel.value = set.model;
+  $("prompt").textContent = (s.prompts || {})[styleSel] ? `Prompt: “${s.prompts[styleSel]}”` : "";
   const camOk = st.camera === "ok", matOk = st.matrix === "on";
   $("cam").textContent = st.camera; $("camDot").className = "dot " + (camOk ? "ok" : "bad");
   $("mat").textContent = matOk ? "on" : "preview only"; $("mat").title = st.matrix;
@@ -204,7 +216,7 @@ document.querySelectorAll("[data-toggle]").forEach(b => b.onclick = () => {
   const k = b.dataset.toggle; send({ [k]: !state.settings[k] });
   b.setAttribute("aria-pressed", String(!state.settings[k]));
 });
-$("model").onchange = e => send({ model: e.target.value, passthrough: false });
+$("model").onchange = e => { state.settings.model = e.target.value; send({ model: e.target.value, passthrough: false }); e.target.blur(); };
 $("reset").onclick = async () => render(await api("/api/reset", {}));
 $("rescan").onclick = async () => render(await api("/api/rescan", {}));
 $("snap").onclick = async () => {
@@ -214,7 +226,9 @@ $("snap").onclick = async () => {
 
 // Poll stats and refresh the previews (~6 fps; the panel itself runs at full rate on the Pi).
 async function poll() {
-  try { render(await api("/api/state")); } catch (e) { $("err").textContent = "server not reachable"; }
+  const my = ++seq;
+  try { const r = await api("/api/state"); if (my > lastWrite && !Object.keys(pending).length) render(r); }
+  catch (e) { $("err").textContent = "server not reachable"; }
 }
 async function refreshPreview() {
   try {
