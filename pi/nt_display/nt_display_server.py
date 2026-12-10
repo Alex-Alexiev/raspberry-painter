@@ -28,7 +28,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STYLES = [("klein", "Van Gogh"), ("vangogh", "Van Gogh"), ("cartoon", "Cartoon"),
           ("lego", "LEGO"), ("field", "Field + blue sky"), ("adain", "Starry Night (AdaIN)"), ("cyber", "Cyberpunk"),
           ("lava", "Lava"), ("noir", "Noir"), ("paper", "Paper"), ("popart", "Pop art"), ("synthwave", "Synthwave"),
-          ("thermal", "Thermal"), ("wood", "Wood"), ("warhol", "Warhol"), ("rhead", "Raspberry heads"), ("neon", "Neon outlines"),
+          ("thermal", "Thermal"), ("wood", "Wood"), ("warhol", "Warhol"), ("rhead", "Raspberry heads"), ("neon", "Neon outlines"), ("smiski_dark", "Smiski (glowing, dark)"), ("smiski_keep", "Smiski (in the scene)"),
           ("tinynas", "Van Gogh"), ("johnson", "Van Gogh"), ("distill", "Van Gogh")]   # generic names last: a style keyword wins
 DEFAULTS = dict(model="", passthrough=False, blank=False, test_pattern=False, panel_brightness=60, brightness=0.0, contrast=1.0,
                 saturation=1.0, gamma=1.0, hue=0.0, warmth=0.0, sharpen=0.0, smoothing=0.0, mirror=True, flip=False,

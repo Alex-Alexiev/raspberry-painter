@@ -164,6 +164,30 @@
   "nt_synthwave_tinynas_u.onnx": {
    "ms": 41.711,
    "source": "nt_compiler latency table (TinyNAS search, Winograd F4x4)"
+  },
+  "aa_smiski_dark_s.onnx": {
+   "ms": 8.1,
+   "source": "same architecture as klein_s: nt_compiler, measured on the Pi 4 (3 threads)"
+  },
+  "aa_smiski_dark_m.onnx": {
+   "ms": 36.9,
+   "source": "same architecture as klein_m: nt_compiler, measured on the Pi 4 (3 threads)"
+  },
+  "aa_smiski_dark_l.onnx": {
+   "ms": 111.6,
+   "source": "same architecture as aa_wood_l: nt_compiler, measured on the Pi 4 (3 threads)"
+  },
+  "aa_smiski_keep_s.onnx": {
+   "ms": 8.1,
+   "source": "same architecture as klein_s: nt_compiler, measured on the Pi 4 (3 threads)"
+  },
+  "aa_smiski_keep_m.onnx": {
+   "ms": 36.9,
+   "source": "same architecture as klein_m: nt_compiler, measured on the Pi 4 (3 threads)"
+  },
+  "aa_smiski_keep_l.onnx": {
+   "ms": 111.6,
+   "source": "same architecture as aa_wood_l: nt_compiler, measured on the Pi 4 (3 threads)"
   }
  }
 }
