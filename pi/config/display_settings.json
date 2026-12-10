@@ -1,0 +1,20 @@
+{
+ "model": "paper_m.onnx",
+ "passthrough": false,
+ "blank": false,
+ "test_pattern": false,
+ "panel_brightness": 86,
+ "brightness": -0.1,
+ "contrast": 0.81,
+ "saturation": 1.73,
+ "gamma": 0.9,
+ "hue": -2.0,
+ "warmth": -0.29,
+ "sharpen": 0.0,
+ "smoothing": 0.0,
+ "mirror": true,
+ "flip": false,
+ "zoom": 1.0,
+ "threads": 3,
+ "max_fps": 55
+}
