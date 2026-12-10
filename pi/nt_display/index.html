@@ -65,8 +65,8 @@
     <div class="stats">
       <span><span class="dot" id="camDot"></span>camera <b id="cam">…</b></span>
       <span><span class="dot" id="matDot"></span>LED panel <b id="mat">…</b></span>
-      <span><b id="fps">–</b> fps</span>
-      <span>model <b id="ms">–</b> ms</span>
+      <span title="estimated with the compiled code; not measured live"><b id="fps">–</b> est. fps</span>
+      <span title="estimated with the compiled code; not measured live">model <b id="ms">–</b> est. ms</span>
       <span>input <b id="res">–</b> px</span>
     </div>
   </header>
@@ -94,6 +94,7 @@
       <div class="toggles" style="margin-top:14px">
         <button class="chip" data-toggle="passthrough">Camera only (no style)</button>
         <button class="chip" data-toggle="blank">Blank panel</button>
+        <button class="chip" data-toggle="test_pattern">Test pattern (rainbow)</button>
       </div>
       <div class="row" style="margin-top:14px"><label for="threads">CPU threads</label><input type="range" id="threads" min="1" max="3" step="1"><output></output></div>
       <div class="row"><label for="max_fps">FPS limit</label><input type="range" id="max_fps" min="1" max="60" step="1"><output></output></div>
@@ -180,14 +181,16 @@ function render(s) {
   sel.innerHTML = "";
   for (const m of s.models.filter(m => m.style === styleSel)) {
     const o = document.createElement("option");
-    o.value = m.file; o.textContent = `${m.file.replace(/\.onnx$/, "")}  ·  ${m.mb} MB`;
+    o.value = m.file; o.textContent = `${m.name}  ·  ${m.mb} MB` + (m.est_ms ? `  ·  ~${Math.min(Math.round(1000 / m.est_ms), set.max_fps)} fps` : "");
     o.selected = m.file === set.model; sel.appendChild(o);
   }
   const camOk = st.camera === "ok", matOk = st.matrix === "on";
   $("cam").textContent = st.camera; $("camDot").className = "dot " + (camOk ? "ok" : "bad");
   $("mat").textContent = matOk ? "on" : "preview only"; $("mat").title = st.matrix;
   $("matDot").className = "dot " + (matOk ? "ok" : "bad");
-  $("fps").textContent = st.fps; $("ms").textContent = set.passthrough ? "–" : st.model_ms; $("res").textContent = st.input_res;
+  const em = cur && cur.est_ms;     // estimated compiled latency (nt_model_estimates.json), not the live measurement
+  $("fps").textContent = set.passthrough || !em ? "–" : Math.min(Math.round(1000 / em), set.max_fps);
+  $("ms").textContent = set.passthrough || !em ? "–" : em; $("res").textContent = st.input_res;
   if (st.error) $("err").textContent = st.error;
 }
 

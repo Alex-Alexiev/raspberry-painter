@@ -29,13 +29,43 @@ STYLES = [("klein", "Van Gogh"), ("vangogh", "Van Gogh"), ("cartoon", "Cartoon")
           ("lego", "LEGO"), ("field", "Field + blue sky"), ("adain", "Starry Night (AdaIN)"), ("cyber", "Cyberpunk"),
           ("lava", "Lava"), ("noir", "Noir"), ("paper", "Paper"), ("popart", "Pop art"), ("synthwave", "Synthwave"),
           ("thermal", "Thermal"), ("wood", "Wood"), ("warhol", "Warhol"), ("rhead", "Raspberry heads"), ("neon", "Neon outlines"),
-          ("tinynas", "Van Gogh"), ("distill", "Van Gogh")]   # generic names last: a style keyword wins
-DEFAULTS = dict(model="", passthrough=False, blank=False, panel_brightness=60, brightness=0.0, contrast=1.0,
+          ("tinynas", "Van Gogh"), ("johnson", "Van Gogh"), ("distill", "Van Gogh")]   # generic names last: a style keyword wins
+DEFAULTS = dict(model="", passthrough=False, blank=False, test_pattern=False, panel_brightness=60, brightness=0.0, contrast=1.0,
                 saturation=1.0, gamma=1.0, hue=0.0, warmth=0.0, sharpen=0.0, smoothing=0.0, mirror=True, flip=False,
                 zoom=1.0, threads=3, max_fps=30)   # 3 inference threads; core 3 is the LED refresh
 RANGES = dict(panel_brightness=(1, 100), brightness=(-0.5, 0.5), contrast=(0.0, 3.0), saturation=(0.0, 3.0),
               gamma=(0.2, 3.0), hue=(-180.0, 180.0), warmth=(-1.0, 1.0), sharpen=(0.0, 3.0), smoothing=(0.0, 0.95),
               zoom=(1.0, 3.0), threads=(1, 3), max_fps=(1, 60))
+
+
+EST = {}   # filled in main() from nt_model_estimates.json
+
+
+def display_name(f):
+    """Name shown on the page: no .onnx, no aa_/nt_ prefix, tagged as a hand-designed or a TinyNAS-searched student.
+    nt_noir_tinynas_u -> "noir · TinyNAS", nt_tinynas_w32_d3_k5_r64 -> "w32_d3_k5_r64 · TinyNAS", aa_cyber_m -> "cyber_m · hand"."""
+    n = f[:-5] if f.endswith(".onnx") else f
+    for pre in ("aa_", "nt_"):
+        n = n[len(pre):] if n.startswith(pre) else n
+    if "tinynas" in n:
+        return n.replace("_tinynas_u", "").replace("tinynas_", "") + " · TinyNAS"
+    return n.replace("scratch_", "") + " · hand"
+
+
+def load_estimates():
+    """Estimated compiled latency per model file (nt_model_estimates.json next to this script), {} if missing."""
+    try:
+        return json.load(open(os.path.join(HERE, "nt_model_estimates.json")))["models"]
+    except (OSError, ValueError, KeyError):
+        return {}
+
+
+def rainbow(t, size=64):
+    """Diagonal rainbow (uint8 size x size x 3) that scrolls with time t (seconds)."""
+    yy, xx = np.mgrid[0:size, 0:size]
+    h = ((xx + yy) / (2 * size) + 0.3 * t) % 1.0 * 6
+    k = lambda n: np.clip(np.abs((n + h) % 6 - 3) - 1, 0, 1)      # HSV -> RGB with S = V = 1
+    return (np.stack([k(0), k(4), k(2)], -1) * 255).astype(np.uint8)
 
 
 def style_of(name):
@@ -100,7 +130,9 @@ class Painter:
         out = []
         for p in sorted(glob.glob(os.path.join(self.models_dir, "*.onnx"))):
             f = os.path.basename(p)
-            out.append(dict(file=f, style=style_of(f), mb=round(os.path.getsize(p) / 1e6, 2)))
+            e = EST.get(f, {})
+            out.append(dict(file=f, name=display_name(f), style=style_of(f), mb=round(os.path.getsize(p) / 1e6, 2),
+                            est_ms=e.get("ms"), est_source=e.get("source", "")))
         return out
 
     def open_matrix(self):
@@ -243,6 +275,8 @@ class Painter:
             out = (adjust(y, s) * 255 + 0.5).astype(np.uint8)
             if s["blank"]:
                 out[:] = 0
+            if s.get("test_pattern"):          # scrolling rainbow drawn by the server: checks page -> server -> panel
+                out = rainbow(time.perf_counter())
             if self.matrix is not None:
                 self.canvas.SetImage(Image.fromarray(out))
                 self.canvas = self.matrix.SwapOnVSync(self.canvas)
@@ -354,6 +388,8 @@ def make_handler(painter):
 
 
 def main():
+    global EST
+    EST = load_estimates()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     home = os.path.expanduser("~" + os.environ.get("SUDO_USER", ""))
     repo_models = os.path.join(HERE, "..", "..", "models")      # models/ of the repository (pi/nt_display/ -> ../../models)
