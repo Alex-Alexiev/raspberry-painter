@@ -6,25 +6,25 @@ You describe a style in words ("Repaint this photo as a Van Gogh oil painting…
 **FLUX.2 klein 4B**, repaints a few thousand photos and video frames in that style. Those pairs then train
 (distil) a **tiny U-Net student**, which runs on the Pi's CPU in under 50 ms per frame. A **hardware-aware
 TinyNAS search** picks the student's architecture under that latency budget, and our **ONNX-to-C++ compiler**
-(`nt_compiler`) makes it run about 1.7–2.4× faster than ONNX Runtime on the Pi.
+(`compiler/`, package `onnx2pi`) makes it run about 1.7–2.4× faster than ONNX Runtime on the Pi.
 
 ```
  text prompt ──► FLUX.2 klein teacher ──► (photo, styled photo) pairs ──► U-Net student / TinyNAS search ──► ONNX
    (GPU, Slurm)        ~0.5 s per frame          stills + video clips           L1 + LPIPS + GAN + flicker loss      │
                                                                                                                     ▼
-                                         Mac: webcam viewer (ONNX Runtime)   or   Pi: nt_compiler → C++ → LED panel
+                                         Mac: webcam viewer (ONNX Runtime)   or   Pi: onnx2pi → C++ → LED panel
 ```
 
 ## Quick start: run a bundled student (no GPU)
 
-`models/` has five TinyNAS students: Van Gogh, field and blue sky, noir, thermal camera and synthwave
-(see [models/README.md](models/README.md)).
+`models/` has TinyNAS students named `<style>_tinynas_<size>.onnx`: Van Gogh, field and blue sky, noir,
+thermal camera and synthwave, size `l` (largest under the 50 ms budget; see [models/README.md](models/README.md)).
 
 **On a Mac (or any laptop with a webcam):**
 ```bash
-./run_pipeline.sh demo --target mac --style vangogh
+./run_pipeline.sh demo --target mac --style vangogh          # --size s|m|l picks the student size (default l)
 ```
-The first run creates `nt_mac_app/.venv` and installs `onnxruntime opencv-python pillow numpy` (about a minute).
+The first run creates `mac_app/.venv` and installs `onnxruntime opencv-python pillow numpy` (about a minute).
 It needs a Python with Tk: use the python.org installer, or `brew install python-tk@3.12` and `PY=python3.12`.
 macOS asks for camera access the first time.
 
@@ -71,30 +71,30 @@ redistribute them. Nothing under `data/` is ever committed.
 
 ### 3. Prompt → students (one command)
 ```bash
-./run_pipeline.sh train --tag nt_mystyle --label "Stained glass" --tinynas \
+./run_pipeline.sh train --tag mystyle --label "Stained glass" --tinynas \
     --prompt "Repaint this photo as a stained glass window with bold black lead lines. Keep the same people, poses and composition."
 ```
-This writes `prompts/nt_mystyle.json` and three task files (`nt_make_tasks.py`), then chains the Slurm jobs:
+This writes `prompts/mystyle.json` and three task files (`pipeline/make_tasks.py`), then chains the Slurm jobs:
 
 | Stage | What it does | Output | Time (L40S) |
 |---|---|---|---|
-| teacher | klein (4 steps, 512 px, seed 0) on 3000 stills, 190 clips (every 4th frame) and the held-out test set | `data/*_nt_mystyle*` | ~1 GPU-h over 4 jobs |
-| students | U-Net `s` and `m`, 8000 iterations, L1 + LPIPS(VGG) + 0.1 PatchGAN + 0.5 noise stability + 2.0 flow-warped temporal loss | `ckpt/nt_mystyle_{s,m}.pt` | ~10 min each |
-| eval/export | LPIPS to the teacher and flicker on held-out stills and video; ONNX export | `out/video_metrics_nt_mystyle.json`, `ckpt/*.onnx` | minutes |
-| `--tinynas` | supernet (100k steps) + search under the 50 ms Pi budget + ONNX export of 6 finalists | `nt_tinynas/runs/nt_sn_u_nt_mystyle/export/` | ~2 h |
+| teacher | klein (4 steps, 512 px, seed 0) on 3000 stills, 190 clips (every 4th frame) and the held-out test set | `data/*_mystyle*` | ~1 GPU-h over 4 jobs |
+| students | U-Net `s` and `m`, 8000 iterations, L1 + LPIPS(VGG) + 0.1 PatchGAN + 0.5 noise stability + 2.0 flow-warped temporal loss | `ckpt/mystyle_{s,m}.pt` | ~10 min each |
+| eval/export | LPIPS to the teacher and flicker on held-out stills and video; ONNX export | `out/video_metrics_mystyle.json`, `ckpt/*.onnx` | minutes |
+| `--tinynas` | supernet (100k steps) + search under the 50 ms Pi budget + ONNX export of 6 finalists | `nas/runs/sn_u_mystyle/export/` | ~2 h |
 
 `--recipe full` uses Alexander's larger recipe: 8× more stills, 17× more clips and 30k iterations, for about
 3–6 GPU-hours of teacher time. `--wait` blocks until every job has finished. Resubmitting is safe, because tasks
-whose output already exists are skipped. Check progress with `./run_pipeline.sh status --tag nt_mystyle`.
+whose output already exists are skipped. Check progress with `./run_pipeline.sh status --tag mystyle`.
 
-Before training, try prompts with `aa_prompt_test.py`: it runs klein on test scenes and saves 64×64 previews.
+Before training, try prompts with `pipeline/prompt_test.py`: it runs klein on test scenes and saves 64×64 previews.
 Small details disappear at 64×64, so bold shapes and colours work best.
 
 ### 4. Deploy (from your laptop)
 ```bash
-./run_pipeline.sh deploy --target mac --tag nt_mystyle --from <user>@<cluster>:/path/to/raspberry-painter
-./run_pipeline.sh deploy --target pi  --tag nt_mystyle --from <user>@<cluster>:/path/to/raspberry-painter --pi <user>@<pi-host>
-./run_pipeline.sh deploy --target pi  --model nt_tinynas/runs/nt_sn_u_nt_mystyle/export/<finalist>.onnx --pi <user>@<pi-host>
+./run_pipeline.sh deploy --target mac --tag mystyle --from <user>@<cluster>:/path/to/raspberry-painter
+./run_pipeline.sh deploy --target pi  --tag mystyle --from <user>@<cluster>:/path/to/raspberry-painter --pi <user>@<pi-host>
+./run_pipeline.sh deploy --target pi  --model nas/runs/sn_u_mystyle/export/<finalist>.onnx --pi <user>@<pi-host>
 ```
 
 ## Reproducing the experiments
@@ -102,7 +102,7 @@ Small details disappear at 64×64, so bold shapes and colours work best.
 ```bash
 ./run_experiments.sh pi --pi <user>@<pi-host>   # compiler vs ONNX Runtime, Winograd, roofline, utilisation -> results/pi/
 ./run_experiments.sh cluster                    # TinyNAS search, Johnson/U-Net baselines, DiT ablations (Van Gogh)
-./run_experiments.sh figures                    # results/nt_why_unet.png once the cluster jobs are done
+./run_experiments.sh figures                    # results/why_unet.png once the cluster jobs are done
 ```
 
 Main results (Van Gogh; Raspberry Pi 4 at 1.8 GHz, 3 threads; lower LPIPS and flicker are better):
@@ -118,28 +118,36 @@ Main results (Van Gogh; Raspberry Pi 4 at 1.8 GHz, 3 threads; lower LPIPS and fl
 
 ## Repository map
 
-| Path | What |
-|---|---|
-| `run_pipeline.sh`, `run_experiments.sh` | push-the-button entry points (start here): `demo`, `display`, `data`, `train`, `status`, `deploy` |
-| `nt_make_tasks.py`, `slurm/nt_tasks.sbatch` | prompt → Slurm task files, and the task runner |
-| `klein.py`, `teach_stills.py`, `teach_video.py` | FLUX.2 klein teacher on stills and clips |
-| `prep_*.py`, `gen_data.py`, `video_flow.py`, `flow.py` | input pools and RAFT optical flow |
-| `train_klein.py`, `models.py`, `video_eval.py`, `export_onnx.py`, `aa_exp_metrics.py` | students, loss, held-out metrics, ONNX export |
-| `nt_tinynas/` | TinyNAS: `tinynas_u/` (U-Net + chain search space, supernet, search, export, fine-tuning), latency tables; `nt_johnson/` baselines; `nt_dit/` diffusion students |
-| `nt_compiler/` | `nt_onnx2pi`: ONNX → NHWC C++ with NEON kernels, Winograd, fusion, a static memory plan and camera/LED ends; benchmarks and roofline |
-| `nt_mac_app/` | desktop webcam viewer (`run_mac.sh`) |
-| `pi/` | Pi setup (`setup_pi.sh`), LED display server + web page (`nt_display/`), ONNX Runtime camera → LED runner, single-image runner |
-| `models/` | bundled ONNX students |
-| `prompts/` | the prompts behind every style |
-| `aa_*.py`, `prompt_app.py`, `lab_core.py`, `pi_demo.py`, `bench.py` | prompt trials, LED-aware evaluation and the original desktop app |
+```
+run_pipeline.sh, run_experiments.sh   push-the-button entry points (start here)
+pipeline/   prompt -> teacher -> students: make_tasks.py (task files), klein.py / teach_stills.py / teach_video.py
+            (FLUX.2 klein teacher), prep_*.py / gen_data.py / flow.py / video_flow.py (input pools, RAFT flow),
+            models.py / train_klein.py (U-Net students and loss), video_eval.py / exp_metrics.py (held-out metrics),
+            export_onnx.py, prompt_test.py (try prompts), eval_led.py / led_loss.py (LED-aware evaluation)
+prompts/    one JSON per style (the file name is the style tag); prompts/trials/ holds the prompt trials
+slurm/      tasks.sbatch: runs one task file line per output, skipping finished outputs
+nas/        hardware-aware TinyNAS: tinynas_u/ (U-Net + chain search space, supernet, search, export, fine-tuning),
+            tinynas/ (shared data, evaluation, export code), latency tables, pick_sml.py (s/m/l picks),
+            jobs/*.sbatch (submit from nas/), baselines/ (Johnson-style CNNs vs U-Nets), dit/ (diffusion students)
+compiler/   onnx2pi: ONNX -> NHWC C++ with NEON kernels, Winograd, fusion, a static memory plan and camera/LED ends;
+            roofline.py, wino_bench.py, actual_util.py (benchmarks)
+mac_app/    desktop webcam viewer (run_mac.sh)
+pi/         setup_pi.sh, camera.py (ONNX Runtime webcam -> LED), run_image.py (one image), pi_demo.py (first demo),
+            display/ (LED display server + web control page)
+models/     bundled ONNX students
+```
+
+Pipeline scripts run from the repository root (`python pipeline/train_klein.py ...`); data, checkpoints and outputs go
+to `data/`, `ckpt/` and `out/` there. TinyNAS jobs run from `nas/` (`cd nas && sbatch jobs/tinynas_u.sbatch`).
 
 The compiler on its own:
-`python3 -m nt_onnx2pi run model.onnx -o build/model --bench 200 --threads 3`
-(run from `nt_compiler/` on the Pi). This compiles the model, checks it against ONNX Runtime on random inputs and
+`python3 -m onnx2pi run model.onnx -o build/model --bench 200 --threads 3`
+(run from `compiler/` on the Pi). This compiles the model, checks it against ONNX Runtime on random inputs and
 compares the speed of the two.
 
 ## Notes
-- File prefixes show who wrote what: `aa_` Alexander, `nt_` Natalie; unprefixed files are the original pipeline.
-- Training data, teacher outputs and checkpoints are not in the repository; only the five small students in
+- Authors: the distillation pipeline, prompts and LED-aware evaluation are Alexander's; TinyNAS, the compiler, the
+  Mac viewer and the Pi display server are Natalie's (see the git history for details).
+- Training data, teacher outputs and checkpoints are not in the repository; only the small students in
   `models/` are. CelebA-HQ (non-commercial, no redistribution) and CelebV-HQ (research only) licences apply to
   anything trained from them.

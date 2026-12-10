@@ -1,0 +1,253 @@
+{
+ "note": "Estimated per-frame model latency with the compiled code (onnx2pi, Raspberry Pi 4, 3 threads), keyed by model name without .onnx. The web page shows est. fps = 1000 / ms, capped by the FPS limit.",
+ "models": {
+  "adain_64": {
+   "ms": 163.7,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "cartoon_s": {
+   "ms": 8.2,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "cyber_m": {
+   "ms": 36.9,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "cyber_s": {
+   "ms": 8.2,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "field_deep_l": {
+   "ms": 271.5,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "field_s": {
+   "ms": 8.1,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "field_tinynas_l": {
+   "ms": 41.7,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "field_tinynas_m": {
+   "ms": 23.5,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "field_tinynas_s": {
+   "ms": 10.9,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "field_tinynas_u": {
+   "ms": 41.711,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "klein_m": {
+   "ms": 36.9,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "klein_s": {
+   "ms": 8.1,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "lava_m": {
+   "ms": 36.8,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "lava_s": {
+   "ms": 8.2,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "lego_attn_m": {
+   "ms": 152.0,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "lego_s": {
+   "ms": 8.2,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "neon_m": {
+   "ms": 37.0,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "neon_s": {
+   "ms": 8.1,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "noir_m": {
+   "ms": 36.9,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "noir_s": {
+   "ms": 8.1,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "noir_tinynas_l": {
+   "ms": 47.1,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "noir_tinynas_m": {
+   "ms": 23.5,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "noir_tinynas_s": {
+   "ms": 10.9,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "noir_tinynas_u": {
+   "ms": 47.103,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "paper_m": {
+   "ms": 36.8,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "paper_s": {
+   "ms": 8.1,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "popart_m": {
+   "ms": 36.8,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "popart_s": {
+   "ms": 8.1,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "rhead_m": {
+   "ms": 36.8,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "rhead_s": {
+   "ms": 8.1,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "scratch_johnson_ds_w32_d3": {
+   "ms": 4.1,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "scratch_johnson_w32_d3": {
+   "ms": 7.7,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "smiski_dark_l": {
+   "ms": 111.6,
+   "source": "same architecture as wood_l: compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "smiski_dark_m": {
+   "ms": 36.9,
+   "source": "same architecture as klein_m: compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "smiski_dark_s": {
+   "ms": 8.1,
+   "source": "same architecture as klein_s: compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "smiski_keep_l": {
+   "ms": 111.6,
+   "source": "same architecture as wood_l: compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "smiski_keep_m": {
+   "ms": 36.9,
+   "source": "same architecture as klein_m: compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "smiski_keep_s": {
+   "ms": 8.1,
+   "source": "same architecture as klein_s: compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "synthwave_m": {
+   "ms": 36.9,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "synthwave_s": {
+   "ms": 8.1,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "synthwave_tinynas_l": {
+   "ms": 41.7,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "synthwave_tinynas_m": {
+   "ms": 23.5,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "synthwave_tinynas_s": {
+   "ms": 10.9,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "synthwave_tinynas_u": {
+   "ms": 41.711,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "thermal_m": {
+   "ms": 36.9,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "thermal_s": {
+   "ms": 8.1,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "thermal_tinynas_l": {
+   "ms": 47.1,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "thermal_tinynas_m": {
+   "ms": 17.0,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "thermal_tinynas_s": {
+   "ms": 10.9,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "thermal_tinynas_u": {
+   "ms": 47.103,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "tinynas_w24_d5_k5_r128": {
+   "ms": 13.1,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "tinynas_w32_d3_k5_r64": {
+   "ms": 11.9,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "tinynas_w32_d3_k5_r96": {
+   "ms": 12.8,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "vangogh_tinynas_l": {
+   "ms": 37.6,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "vangogh_tinynas_m": {
+   "ms": 23.5,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "vangogh_tinynas_s": {
+   "ms": 10.9,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "vangogh_tinynas_u": {
+   "ms": 37.632,
+   "source": "TinyNAS latency table (onnx2pi, Winograd F(4x4,3x3))"
+  },
+  "warhol_m": {
+   "ms": 36.8,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "warhol_s": {
+   "ms": 8.2,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "wood_l": {
+   "ms": 111.6,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "wood_m": {
+   "ms": 37.0,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  },
+  "wood_s": {
+   "ms": 8.2,
+   "source": "compiled with onnx2pi, measured on the Pi 4 (3 threads)"
+  }
+ }
+}
