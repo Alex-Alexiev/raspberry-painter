@@ -15,6 +15,8 @@ architecture under the 50 ms Raspberry Pi 4 budget (3 threads, compiled with `nt
 
 "Est. Pi 4 latency" comes from the search's latency table (`nt_tinynas/latency_table_u_f43.json`), which compiles each
 architecture with the real compiler. Measure it on your Pi with `./run_experiments.sh pi --pi user@host`.
+In the display server (ONNX Runtime, 3 threads, live webcam) we measured 75 ms (Van Gogh), 83 ms (field) and
+100 ms (noir); the compiler is 1.7–2.4× faster than ONNX Runtime on our other U-Nets.
 "supernet" means the weights were taken straight from the trained supernet; the Van Gogh student was fine-tuned alone
 for 20k more steps (`nt_tinynas/nt_ft_u.sbatch`), which lowered its flicker from 9.74 to 8.97.
 

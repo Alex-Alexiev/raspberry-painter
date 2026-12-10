@@ -17,6 +17,10 @@
 #        Pi : copies the student and the compiler to the Pi, compiles it (checked against ONNX Runtime and timed),
 #             builds the LED binary and streams the webcam through it onto the 64x64 panel. --ort runs ONNX Runtime instead.
 #
+#   ./run_pipeline.sh display --pi user@host [--model extra.onnx]                            (from your laptop)
+#        Starts the LED display server on the Pi: webcam -> any student in models/ -> panel, with a web page
+#        (http://<pi>:8080) to switch style/model and tune brightness, contrast, saturation, gamma, zoom, ...
+#
 #   ./run_pipeline.sh data   [--link /path/to/existing/data]                                 (on the cluster, once)
 #        Builds the input image and video pools (data/) from public datasets, or links an existing data/ folder.
 #
@@ -27,8 +31,8 @@ cd "$(dirname "$0")"
 ROOT=$PWD
 
 die() { echo "error: $*" >&2; exit 1; }
-cmd=${1:-}; [ -n "$cmd" ] && shift || { sed -n '2,27p' "$0"; exit 1; }
-case $cmd in -h|--help|help) sed -n '2,27p' "$0"; exit 0 ;; esac
+cmd=${1:-}; [ -n "$cmd" ] && shift || { sed -n '2,31p' "$0"; exit 1; }
+case $cmd in -h|--help|help) sed -n '2,31p' "$0"; exit 0 ;; esac
 TAG="" PROMPT="" LABEL="" RECIPE=quick TINYNAS=0 WAIT=0 TARGET="" STYLE=vangogh PI="${PI:-}" FROM="" MODEL="" SIZE=m ORT=0 LINK=""
 while [ $# -gt 0 ]; do
   case $1 in
@@ -37,7 +41,7 @@ while [ $# -gt 0 ]; do
     --target) TARGET=$2; shift ;;    --style) STYLE=$2; shift ;;     --pi) PI=$2; shift ;;
     --from) FROM=$2; shift ;;        --model) MODEL=$2; shift ;;     --size) SIZE=$2; shift ;;
     --ort) ORT=1 ;;                  --link) LINK=$2; shift ;;
-    -h|--help) sed -n '2,27p' "$0"; exit 0 ;;
+    -h|--help) sed -n '2,31p' "$0"; exit 0 ;;
     *) die "unknown option $1 (see ./run_pipeline.sh --help)" ;;
   esac; shift
 done
@@ -96,6 +100,18 @@ case $cmd in
     m=models/nt_${STYLE}_tinynas_u.onnx; [ -f "$m" ] || die "no bundled model $m (see models/README.md)"
     if [ "$TARGET" = mac ]; then deploy_mac "$m"; else deploy_pi "$m"; fi ;;
 
+  display)
+    [ -n "$PI" ] || die "--pi user@host"
+    ssh "$PI" "mkdir -p $PI_DIR/models"
+    rsync -a --exclude __pycache__ --exclude 'nt_display_settings.json' --exclude snapshots pi "$PI:$PI_DIR/"
+    rsync -a models/*.onnx ${MODEL:+"$MODEL"} "$PI:$PI_DIR/models/"
+    # [n]t_... keeps pkill from matching this ssh command itself; PYBIN is resolved as the user, before sudo
+    ssh -n "$PI" "sudo pkill -f 'python[^ ]* [^ ]*[n]t_display_server.py' || true; sleep 1; cd $PI_DIR && PYBIN=$PI_PY && \
+      sudo -b sh -c \"exec setsid \$PYBIN pi/nt_display/nt_display_server.py --pwm-bits 8 --refresh-hz 200 > display.log 2>&1 < /dev/null\" \
+      > /dev/null 2>&1 < /dev/null"
+    sleep 8; ssh "$PI" "tail -2 $PI_DIR/display.log"
+    host=${PI#*@}; echo "open http://$host:8080 (stop it with: ssh $PI \"sudo pkill -f [n]t_display_server.py\")" ;;
+
   data)
     mkdir -p data/video logs
     if [ -n "$LINK" ]; then
@@ -149,5 +165,5 @@ case $cmd in
     [ -f "$MODEL" ] || die "$MODEL not found (train it first, or fetch it with --from user@cluster:/path/to/repo)"
     if [ "$TARGET" = mac ]; then deploy_mac "$MODEL"; else deploy_pi "$MODEL"; fi ;;
 
-  *) die "unknown command $cmd (demo | data | train | status | deploy)" ;;
+  *) die "unknown command $cmd (demo | display | data | train | status | deploy)" ;;
 esac

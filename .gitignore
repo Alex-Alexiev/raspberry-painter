@@ -22,3 +22,5 @@ __pycache__/
 *.tmp
 .DS_Store
 wandb/
+pi/nt_display/nt_display_settings.json
+pi/nt_display/snapshots/

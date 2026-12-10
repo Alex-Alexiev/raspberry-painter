@@ -37,6 +37,16 @@ This copies the compiler and the student to the Pi. It then compiles the student
 ONNX Runtime, times it, builds the LED binary and streams the webcam through it onto the panel. Add `--ort` to run
 ONNX Runtime instead of the compiled code.
 
+**Pi display server with a web control page:**
+```bash
+./run_pipeline.sh display --pi <user>@<pi-host>      # then open http://<pi-host>:8080 on a phone or laptop
+```
+This runs every student in `models/` live (webcam → student → panel) with ONNX Runtime on 3 threads. The bundled
+TinyNAS students run at 75–100 ms (about 10–11 fps) this way; the original U-Net `s` students run at about 25 ms (30 fps).
+Use `demo`/`deploy --target pi` for the compiled models, which the search sized to fit 50 ms. The page lets you
+switch style and model, and adjust panel brightness, contrast, saturation, gamma, hue, warmth, sharpening,
+smoothing, zoom and mirroring. The settings persist across restarts.
+
 ## The full pipeline: your own prompt
 
 ### 1. Set up the cluster (once)
@@ -110,7 +120,7 @@ Main results (Van Gogh; Raspberry Pi 4 at 1.8 GHz, 3 threads; lower LPIPS and fl
 
 | Path | What |
 |---|---|
-| `run_pipeline.sh`, `run_experiments.sh` | push-the-button entry points (start here) |
+| `run_pipeline.sh`, `run_experiments.sh` | push-the-button entry points (start here): `demo`, `display`, `data`, `train`, `status`, `deploy` |
 | `nt_make_tasks.py`, `slurm/nt_tasks.sbatch` | prompt → Slurm task files, and the task runner |
 | `klein.py`, `teach_stills.py`, `teach_video.py` | FLUX.2 klein teacher on stills and clips |
 | `prep_*.py`, `gen_data.py`, `video_flow.py`, `flow.py` | input pools and RAFT optical flow |
@@ -118,7 +128,7 @@ Main results (Van Gogh; Raspberry Pi 4 at 1.8 GHz, 3 threads; lower LPIPS and fl
 | `nt_tinynas/` | TinyNAS: `tinynas_u/` (U-Net + chain search space, supernet, search, export, fine-tuning), latency tables; `nt_johnson/` baselines; `nt_dit/` diffusion students |
 | `nt_compiler/` | `nt_onnx2pi`: ONNX → NHWC C++ with NEON kernels, Winograd, fusion, a static memory plan and camera/LED ends; benchmarks and roofline |
 | `nt_mac_app/` | desktop webcam viewer (`run_mac.sh`) |
-| `pi/` | Pi setup, ONNX Runtime camera → LED runner, single-image runner |
+| `pi/` | Pi setup (`setup_pi.sh`), LED display server + web page (`nt_display/`), ONNX Runtime camera → LED runner, single-image runner |
 | `models/` | bundled ONNX students |
 | `prompts/` | the prompts behind every style |
 | `aa_*.py`, `prompt_app.py`, `lab_core.py`, `pi_demo.py`, `bench.py` | prompt trials, LED-aware evaluation and the original desktop app |
