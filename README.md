@@ -8,6 +8,11 @@ You describe a style in words ("Repaint this photo as a Van Gogh oil painting…
 TinyNAS search** picks the student's architecture under that latency budget, and our **ONNX-to-C++ compiler**
 (`compiler/`, package `onnx2pi`) makes it run about 1.7–2.4× faster than ONNX Runtime on the Pi.
 
+**Demo:** the 64×64 LED panel cycling through nine styles (neon outlines, Smiski, woodblock print, paper-cut collage,
+Van Gogh, molten lava, field and blue sky, anime cyberpunk, film noir), each run by a distilled student on the Pi.
+
+VIDEO_URL_PLACEHOLDER
+
 ```
  text prompt ──► FLUX.2 klein teacher ──► (photo, styled photo) pairs ──► U-Net student / TinyNAS search ──► ONNX
    (GPU, Slurm)        ~0.5 s per frame          stills + video clips           L1 + LPIPS + GAN + flicker loss      │
