@@ -11,7 +11,7 @@ TinyNAS search** picks the student's architecture under that latency budget, and
 **Demo:** the 64×64 LED panel cycling through nine styles (neon outlines, Smiski, woodblock print, paper-cut collage,
 Van Gogh, molten lava, field and blue sky, anime cyberpunk, film noir), each run by a distilled student on the Pi.
 
-VIDEO_URL_PLACEHOLDER
+https://github.com/user-attachments/assets/a0f164c8-20c8-4e84-9b22-04081a445898
 
 ```
  text prompt ──► FLUX.2 klein teacher ──► (photo, styled photo) pairs ──► U-Net student / TinyNAS search ──► ONNX
